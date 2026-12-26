@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the wire revision and the modules you used."
+title: "OMI: Open Mahjong Interoperability"
+type: software
+authors:
+  - name: "Mahjong Protocol contributors"
+    website: "https://github.com/MahjongProtocol"
+repository-code: "https://github.com/MahjongProtocol/OMI"
+url: "https://github.com/MahjongProtocol/OMI/tree/v0.3.0-beta.1/spec"
+version: "0.3.0-beta.1"
+preferred-citation:
+  type: report
+  title: "Open Mahjong Interoperability: Core archive specification"
+  authors:
+    - name: "Mahjong Protocol contributors"
+  version: "0.2.0-draft.1"
+  url: "https://github.com/MahjongProtocol/OMI/blob/v0.3.0-beta.1/spec/v0.2/core.md"
+license: Apache-2.0
+keywords:
+  - mahjong
+  - interoperability
+  - replay
+  - riichi

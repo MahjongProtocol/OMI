@@ -1,0 +1,49 @@
+{
+  "status": "insufficient_information",
+  "provider": {
+    "id": "mahjong-python",
+    "version": "2.0.0"
+  },
+  "rules": {
+    "id": "riichi4-standard",
+    "version": "0.1.0-draft.1"
+  },
+  "han": null,
+  "fu": null,
+  "yaku": [],
+  "bonuses": [],
+  "yakuman_multiplier": null,
+  "payments": null,
+  "fu_details": null,
+  "decomposition": {
+    "state": "missing"
+  },
+  "knowledge": {
+    "han": {
+      "state": "missing"
+    },
+    "fu": {
+      "state": "missing"
+    },
+    "yaku": {
+      "state": "missing"
+    },
+    "bonuses": {
+      "state": "missing"
+    },
+    "payments": {
+      "state": "missing"
+    },
+    "fu_details": {
+      "state": "missing"
+    }
+  },
+  "backend_result": null,
+  "issues": [
+    {
+      "code": "missing_ura",
+      "message": "A riichi win needs the complete actual ura indicators",
+      "path": "ura_indicators"
+    }
+  ]
+}

@@ -1,0 +1,2205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:riichi-record:0.2.0-draft.1",
+  "title": "Trusted omi.riichi.record revision 1 payload schemas",
+  "description": "Local event shape specialization for the reviewed 3/4-player module combinations. Resolution and transitions are separate checks.",
+  "type": "object",
+  "properties": {
+    "players": {
+      "enum": [
+        3,
+        4
+      ]
+    },
+    "events": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "players",
+    "events"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "players": {
+            "const": 3
+          }
+        },
+        "required": [
+          "players"
+        ]
+      },
+      "then": {
+        "properties": {
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/event3"
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "players": {
+            "const": 4
+          }
+        },
+        "required": [
+          "players"
+        ]
+      },
+      "then": {
+        "properties": {
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/event4"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "jsonValue": {
+      "anyOf": [
+        {
+          "type": [
+            "null",
+            "boolean",
+            "string",
+            "number"
+          ]
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      ]
+    },
+    "seat3": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "knownTile3": {
+      "type": "string",
+      "enum": [
+        "1m",
+        "9m",
+        "1p",
+        "2p",
+        "3p",
+        "4p",
+        "5p",
+        "6p",
+        "7p",
+        "8p",
+        "9p",
+        "1s",
+        "2s",
+        "3s",
+        "4s",
+        "5s",
+        "6s",
+        "7s",
+        "8s",
+        "9s",
+        "5pr",
+        "5sr",
+        "E",
+        "S",
+        "W",
+        "N",
+        "P",
+        "F",
+        "C"
+      ]
+    },
+    "tile3": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/knownTile3"
+        },
+        {
+          "const": "?"
+        }
+      ]
+    },
+    "sourceResult3": {
+      "type": "object",
+      "properties": {
+        "han": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "fu": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "yaku": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": {
+                          "$ref": "#/$defs/jsonValue"
+                        }
+                      },
+                      {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/jsonValue"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "han",
+        "fu",
+        "yaku"
+      ],
+      "additionalProperties": false
+    },
+    "start_gamePayload3": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "start_handPayload3": {
+      "type": "object",
+      "properties": {
+        "hand_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "round_wind": {
+          "enum": [
+            "E",
+            "S",
+            "W",
+            "N"
+          ]
+        },
+        "hand_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "honba": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "riichi_sticks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "dealer": {
+          "$ref": "#/$defs/seat3"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "hands": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/knownTile3"
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "minItems": 13,
+            "maxItems": 13
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "dora_indicator": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/knownTile3"
+            },
+            {
+              "const": "?"
+            }
+          ]
+        }
+      },
+      "required": [
+        "hand_id",
+        "round_wind",
+        "hand_number",
+        "honba",
+        "riichi_sticks",
+        "dealer",
+        "scores",
+        "dora_indicator"
+      ],
+      "additionalProperties": false
+    },
+    "drawPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/knownTile3"
+            },
+            {
+              "const": "?"
+            }
+          ]
+        }
+      },
+      "required": [
+        "actor",
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "discardPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        },
+        "tsumogiri": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "actor",
+        "tile",
+        "tsumogiri"
+      ],
+      "additionalProperties": false
+    },
+    "closed_kanPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile3"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "actor",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "added_kanPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile3"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "riichi_declaredPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        }
+      },
+      "required": [
+        "actor"
+      ],
+      "additionalProperties": false
+    },
+    "riichi_acceptedPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor"
+      ],
+      "additionalProperties": false
+    },
+    "doraPayload3": {
+      "type": "object",
+      "properties": {
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        }
+      },
+      "required": [
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "winPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "target": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "ura_indicators": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile3"
+          }
+        },
+        "source_result": {
+          "$ref": "#/$defs/sourceResult3"
+        },
+        "scoring_conditions": {
+          "$ref": "#/$defs/scoringConditions3"
+        }
+      },
+      "required": [
+        "actor",
+        "target"
+      ],
+      "additionalProperties": false
+    },
+    "draw_endPayload3": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "end_handPayload3": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "end_gamePayload3": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "opaquePayload3": {
+      "type": "object",
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "source_type"
+      ],
+      "additionalProperties": false
+    },
+    "chiPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "target": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile3"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "ponPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "target": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile3"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "open_kanPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "target": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile3"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile3"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "scoringConditions3": {
+      "type": "object",
+      "properties": {
+        "riichi": {
+          "type": "boolean"
+        },
+        "double_riichi": {
+          "type": "boolean"
+        },
+        "ippatsu": {
+          "type": "boolean"
+        },
+        "rinshan": {
+          "type": "boolean"
+        },
+        "chankan": {
+          "type": "boolean"
+        },
+        "haitei": {
+          "type": "boolean"
+        },
+        "houtei": {
+          "type": "boolean"
+        },
+        "tenhou": {
+          "type": "boolean"
+        },
+        "chiihou": {
+          "type": "boolean"
+        },
+        "renhou": {
+          "type": "boolean"
+        },
+        "nagashi_mangan": {
+          "type": "boolean"
+        },
+        "open_riichi": {
+          "type": "boolean"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "nukiPayload3": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat3"
+        },
+        "tile": {
+          "const": "N"
+        }
+      },
+      "required": [
+        "actor",
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "event3": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "type": {
+          "enum": [
+            "start_game",
+            "start_hand",
+            "draw",
+            "discard",
+            "closed_kan",
+            "added_kan",
+            "riichi_declared",
+            "riichi_accepted",
+            "dora",
+            "win",
+            "draw_end",
+            "end_hand",
+            "end_game",
+            "opaque",
+            "pon",
+            "open_kan",
+            "nuki"
+          ]
+        },
+        "data": {
+          "type": "object"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      },
+      "required": [
+        "event_id",
+        "seq",
+        "type",
+        "data"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "start_game"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/start_gamePayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "start_hand"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/start_handPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "draw"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/drawPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "discard"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/discardPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "closed_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/closed_kanPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "added_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/added_kanPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "riichi_declared"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/riichi_declaredPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "riichi_accepted"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/riichi_acceptedPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "dora"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/doraPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "win"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/winPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "draw_end"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/draw_endPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "end_hand"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/end_handPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "end_game"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/end_gamePayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "opaque"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/opaquePayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "pon"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/ponPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "open_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/open_kanPayload3"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "nuki"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/nukiPayload3"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "seat4": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "knownTile4": {
+      "type": "string",
+      "enum": [
+        "1m",
+        "2m",
+        "3m",
+        "4m",
+        "5m",
+        "6m",
+        "7m",
+        "8m",
+        "9m",
+        "1p",
+        "2p",
+        "3p",
+        "4p",
+        "5p",
+        "6p",
+        "7p",
+        "8p",
+        "9p",
+        "1s",
+        "2s",
+        "3s",
+        "4s",
+        "5s",
+        "6s",
+        "7s",
+        "8s",
+        "9s",
+        "5mr",
+        "5pr",
+        "5sr",
+        "E",
+        "S",
+        "W",
+        "N",
+        "P",
+        "F",
+        "C"
+      ]
+    },
+    "tile4": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/knownTile4"
+        },
+        {
+          "const": "?"
+        }
+      ]
+    },
+    "sourceResult4": {
+      "type": "object",
+      "properties": {
+        "han": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "fu": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "yaku": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": {
+                          "$ref": "#/$defs/jsonValue"
+                        }
+                      },
+                      {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/jsonValue"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "han",
+        "fu",
+        "yaku"
+      ],
+      "additionalProperties": false
+    },
+    "start_gamePayload4": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "start_handPayload4": {
+      "type": "object",
+      "properties": {
+        "hand_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "round_wind": {
+          "enum": [
+            "E",
+            "S",
+            "W",
+            "N"
+          ]
+        },
+        "hand_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "honba": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "riichi_sticks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "dealer": {
+          "$ref": "#/$defs/seat4"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "hands": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/knownTile4"
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "minItems": 13,
+            "maxItems": 13
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "dora_indicator": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/knownTile4"
+            },
+            {
+              "const": "?"
+            }
+          ]
+        }
+      },
+      "required": [
+        "hand_id",
+        "round_wind",
+        "hand_number",
+        "honba",
+        "riichi_sticks",
+        "dealer",
+        "scores",
+        "dora_indicator"
+      ],
+      "additionalProperties": false
+    },
+    "drawPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/knownTile4"
+            },
+            {
+              "const": "?"
+            }
+          ]
+        }
+      },
+      "required": [
+        "actor",
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "discardPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        },
+        "tsumogiri": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "actor",
+        "tile",
+        "tsumogiri"
+      ],
+      "additionalProperties": false
+    },
+    "closed_kanPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile4"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "actor",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "added_kanPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile4"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "riichi_declaredPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        }
+      },
+      "required": [
+        "actor"
+      ],
+      "additionalProperties": false
+    },
+    "riichi_acceptedPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "actor"
+      ],
+      "additionalProperties": false
+    },
+    "doraPayload4": {
+      "type": "object",
+      "properties": {
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        }
+      },
+      "required": [
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "winPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "target": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "ura_indicators": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile4"
+          }
+        },
+        "source_result": {
+          "$ref": "#/$defs/sourceResult4"
+        },
+        "scoring_conditions": {
+          "$ref": "#/$defs/scoringConditions4"
+        }
+      },
+      "required": [
+        "actor",
+        "target"
+      ],
+      "additionalProperties": false
+    },
+    "draw_endPayload4": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "end_handPayload4": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "end_gamePayload4": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "opaquePayload4": {
+      "type": "object",
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "source_type"
+      ],
+      "additionalProperties": false
+    },
+    "chiPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "target": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile4"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "ponPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "target": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile4"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "open_kanPayload4": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "$ref": "#/$defs/seat4"
+        },
+        "target": {
+          "$ref": "#/$defs/seat4"
+        },
+        "tile": {
+          "$ref": "#/$defs/knownTile4"
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/knownTile4"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "scoringConditions4": {
+      "type": "object",
+      "properties": {
+        "riichi": {
+          "type": "boolean"
+        },
+        "double_riichi": {
+          "type": "boolean"
+        },
+        "ippatsu": {
+          "type": "boolean"
+        },
+        "rinshan": {
+          "type": "boolean"
+        },
+        "chankan": {
+          "type": "boolean"
+        },
+        "haitei": {
+          "type": "boolean"
+        },
+        "houtei": {
+          "type": "boolean"
+        },
+        "tenhou": {
+          "type": "boolean"
+        },
+        "chiihou": {
+          "type": "boolean"
+        },
+        "renhou": {
+          "type": "boolean"
+        },
+        "nagashi_mangan": {
+          "type": "boolean"
+        },
+        "open_riichi": {
+          "type": "boolean"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "event4": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "type": {
+          "enum": [
+            "start_game",
+            "start_hand",
+            "draw",
+            "discard",
+            "closed_kan",
+            "added_kan",
+            "riichi_declared",
+            "riichi_accepted",
+            "dora",
+            "win",
+            "draw_end",
+            "end_hand",
+            "end_game",
+            "opaque",
+            "chi",
+            "pon",
+            "open_kan"
+          ]
+        },
+        "data": {
+          "type": "object"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      },
+      "required": [
+        "event_id",
+        "seq",
+        "type",
+        "data"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "start_game"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/start_gamePayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "start_hand"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/start_handPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "draw"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/drawPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "discard"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/discardPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "closed_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/closed_kanPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "added_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/added_kanPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "riichi_declared"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/riichi_declaredPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "riichi_accepted"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/riichi_acceptedPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "dora"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/doraPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "win"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/winPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "draw_end"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/draw_endPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "end_hand"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/end_handPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "end_game"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/end_gamePayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "opaque"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/opaquePayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "chi"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/chiPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "pon"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/ponPayload4"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "open_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/open_kanPayload4"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

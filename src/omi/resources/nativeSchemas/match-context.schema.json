@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:riichi-match-context:1",
+  "title": "Riichi public match parameters revision 1",
+  "type": "object",
+  "additionalProperties": false,
+  "minProperties": 1,
+  "properties": {
+    "length": {
+      "enum": [
+        "single",
+        "east",
+        "south"
+      ]
+    },
+    "bankruptcy": {
+      "enum": [
+        "negative",
+        "nonpositive",
+        "disabled"
+      ]
+    },
+    "dealer_repeat": {
+      "enum": [
+        "tenpai",
+        "win",
+        "always"
+      ]
+    },
+    "multi_ron": {
+      "enum": [
+        "all",
+        "head_bump"
+      ]
+    },
+    "triple_ron": {
+      "enum": [
+        "all",
+        "abort",
+        "head_bump"
+      ]
+    },
+    "extension": {
+      "enum": [
+        "none",
+        "one_wind",
+        "sudden_death"
+      ]
+    },
+    "end_on_dealer_win": {
+      "enum": [
+        true,
+        false
+      ]
+    },
+    "end_on_dealer_tenpai": {
+      "enum": [
+        true,
+        false
+      ]
+    },
+    "pao": {
+      "enum": [
+        "none",
+        "dragons_winds",
+        "dragons_winds_quads"
+      ]
+    },
+    "kuikae": {
+      "enum": [
+        "none",
+        "same_tile",
+        "same_tile_and_suji"
+      ]
+    },
+    "riichi_sticks": {
+      "enum": [
+        "first_winner",
+        "split"
+      ]
+    },
+    "honba": {
+      "enum": [
+        "each_winner",
+        "first_winner"
+      ]
+    },
+    "starting_points": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 1000000,
+      "multipleOf": 100
+    },
+    "target_points": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 1000000,
+      "multipleOf": 100
+    }
+  },
+  "not": {
+    "required": [
+      "multi_ron",
+      "triple_ron"
+    ],
+    "properties": {
+      "multi_ron": {
+        "const": "head_bump"
+      },
+      "triple_ron": {
+        "const": "all"
+      }
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-native",
+  "rules": {
+    "id": "omi.riichi3.reference",
+    "revision": "1",
+    "family": "riichi",
+    "players": 3,
+    "tile_inventory_ref": {
+      "id": "omi.tiles.riichi108.red2",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "omi.riichi.record",
+        "revision": "1",
+        "parameters": {
+          "chi_allowed": false,
+          "nuki": "north-own-draw",
+          "riichi_deposit": 1000,
+          "closed_kan_visibility": "kind-only"
+        }
+      }
+    },
+    "provenance": {
+      "kind": "OMI integration profile",
+      "source_notes": "Self-owned finite integration semantics; not a certified rulebook.",
+      "semantic_contract": "0.2.0-draft.1"
+    }
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "start_game",
+      "data": {}
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "start_hand",
+      "data": {
+        "hand_id": "synthetic-native-hand",
+        "round_wind": "E",
+        "hand_number": 1,
+        "honba": 0,
+        "riichi_sticks": 0,
+        "dealer": 0,
+        "scores": [
+          35000,
+          35000,
+          35000
+        ],
+        "hands": [
+          [
+            "1m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5pr",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "E",
+            "N"
+          ],
+          [
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5sr",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "E",
+            "S",
+            "W",
+            "N"
+          ],
+          [
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "1s",
+            "2s",
+            "3s",
+            "7s",
+            "8s",
+            "9s",
+            "C"
+          ]
+        ],
+        "dora_indicator": "F"
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "F"
+      }
+    },
+    {
+      "event_id": "e3",
+      "seq": 3,
+      "type": "nuki",
+      "data": {
+        "actor": 0,
+        "tile": "N"
+      }
+    },
+    {
+      "event_id": "e4",
+      "seq": 4,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "P"
+      }
+    },
+    {
+      "event_id": "e5",
+      "seq": 5,
+      "type": "discard",
+      "data": {
+        "actor": 0,
+        "tile": "P",
+        "tsumogiri": true
+      }
+    },
+    {
+      "event_id": "e6",
+      "seq": 6,
+      "type": "draw",
+      "data": {
+        "actor": 1,
+        "tile": "C"
+      }
+    },
+    {
+      "event_id": "e7",
+      "seq": 7,
+      "type": "discard",
+      "data": {
+        "actor": 1,
+        "tile": "C",
+        "tsumogiri": true
+      }
+    },
+    {
+      "event_id": "e8",
+      "seq": 8,
+      "type": "win",
+      "data": {
+        "actor": 2,
+        "target": 1,
+        "tile": "C",
+        "deltas": [
+          0,
+          -2000,
+          2000
+        ],
+        "scores": [
+          35000,
+          33000,
+          37000
+        ]
+      }
+    },
+    {
+      "event_id": "e9",
+      "seq": 9,
+      "type": "end_hand",
+      "data": {}
+    },
+    {
+      "event_id": "e10",
+      "seq": 10,
+      "type": "end_game",
+      "data": {}
+    }
+  ],
+  "source": {
+    "synthetic": true,
+    "provenance": "Original OMI synthetic riichi3 interchange fixture; no real player log",
+    "result_status": "Source assertions; no payment or complete game-law validation"
+  },
+  "profiles": [
+    "core.record"
+  ],
+  "extensions": [],
+  "analyses": []
+}

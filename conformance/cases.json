@@ -1,0 +1,100 @@
+{
+  "wire": "0.2.0-draft.1",
+  "cases": [
+    {
+      "name": "flower-replacement",
+      "file": "flower-replacement.json",
+      "scope": "archive",
+      "family": "example.flower-replacement",
+      "players": 4,
+      "events": 4
+    },
+    {
+      "name": "exchange-and-continue",
+      "file": "exchange-and-continue.json",
+      "scope": "archive",
+      "family": "example.exchange-and-continue",
+      "players": 4,
+      "events": 6
+    },
+    {
+      "name": "wildcard-study",
+      "file": "wildcard-study.json",
+      "scope": "archive",
+      "family": "example.wildcard-study",
+      "players": 2,
+      "events": 3
+    },
+    {
+      "name": "duplicate-event",
+      "file": "duplicate-event.json",
+      "scope": "invalid",
+      "error": "reference.event_id"
+    },
+    {
+      "name": "wrong-seats",
+      "file": "wrong-seats.json",
+      "scope": "invalid",
+      "error": "reference.seats"
+    },
+    {
+      "name": "order-gap",
+      "file": "order-gap.json",
+      "scope": "invalid",
+      "error": "reference.sequence"
+    },
+    {
+      "name": "unbound-analysis",
+      "file": "unbound-analysis.json",
+      "scope": "invalid",
+      "error": "reference.event_ref"
+    },
+    {
+      "name": "riichi-draw",
+      "file": "riichi-draw.json",
+      "scope": "replay",
+      "family": "riichi",
+      "players": 4,
+      "events": 7,
+      "first_view": "riichi-before-discard.json",
+      "origin": "draw"
+    },
+    {
+      "name": "riichi-held",
+      "file": "riichi-held.json",
+      "scope": "replay",
+      "family": "riichi",
+      "players": 4,
+      "events": 7,
+      "first_view": "riichi-before-discard.json",
+      "origin": "held"
+    },
+    {
+      "name": "sanma",
+      "file": "../fixtures/riichi3/nuki-source-settlement.json",
+      "scope": "replay",
+      "family": "riichi",
+      "players": 3,
+      "events": 11,
+      "first_view": "sanma-before-nuki.json"
+    },
+    {
+      "name": "double-chankan",
+      "file": "double-chankan.json",
+      "scope": "replay",
+      "family": "riichi",
+      "players": 4,
+      "events": 20,
+      "first_view": "double-chankan.view.json"
+    },
+    {
+      "name": "north-claim",
+      "file": "north-claim.json",
+      "scope": "replay",
+      "family": "riichi",
+      "players": 3,
+      "events": 7,
+      "first_view": "north-claim.view.json"
+    }
+  ]
+}

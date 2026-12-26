@@ -1,0 +1,2032 @@
+{
+  "id": "omi.riichi.provider-bindings",
+  "revision": "1",
+  "status": "experimental",
+  "purpose": "Version-scoped factual native codes; concept matches do not establish definition equivalence.",
+  "provenance": {
+    "publisher": "OMI project",
+    "method": "Original semantic descriptions and translations, with factual pinned-provider metadata.",
+    "sources": [
+      "https://github.com/MahjongRepository/mahjong/tree/27ee0f926132d0659e83a26540ce996b09fe4257"
+    ],
+    "upstream_version": "mahjong==2.0.0",
+    "rulebook_certification": false
+  },
+  "award_catalog_ref": {
+    "id": "omi.riichi.awards",
+    "revision": "1"
+  },
+  "unit_catalog_ref": {
+    "id": "omi.riichi.units",
+    "revision": "1"
+  },
+  "bindings": [
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 0,
+        "class": "Tsumo",
+        "name": "Menzen Tsumo",
+        "han_open": 0,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.menzen_tsumo",
+      "definition_ref": {
+        "id": "omi.riichi.definition.menzen_tsumo",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 1,
+        "class": "Riichi",
+        "name": "Riichi",
+        "han_open": 0,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.riichi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.riichi",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 2,
+        "class": "OpenRiichi",
+        "name": "Open Riichi",
+        "han_open": 0,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.open_riichi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.open_riichi",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 3,
+        "class": "Ippatsu",
+        "name": "Ippatsu",
+        "han_open": 0,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.ippatsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.ippatsu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 4,
+        "class": "Chankan",
+        "name": "Chankan",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chankan",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chankan",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 5,
+        "class": "Rinshan",
+        "name": "Rinshan Kaihou",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.rinshan",
+      "definition_ref": {
+        "id": "omi.riichi.definition.rinshan",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 6,
+        "class": "Haitei",
+        "name": "Haitei Raoyue",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.haitei",
+      "definition_ref": {
+        "id": "omi.riichi.definition.haitei",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 7,
+        "class": "Houtei",
+        "name": "Houtei Raoyui",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.houtei",
+      "definition_ref": {
+        "id": "omi.riichi.definition.houtei",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 8,
+        "class": "DaburuRiichi",
+        "name": "Double Riichi",
+        "han_open": 0,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.double_riichi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.double_riichi",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 9,
+        "class": "DaburuOpenRiichi",
+        "name": "Double Open Riichi",
+        "han_open": 0,
+        "han_closed": 3,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.double_open_riichi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.double_open_riichi",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 10,
+        "class": "NagashiMangan",
+        "name": "Nagashi Mangan",
+        "han_open": 5,
+        "han_closed": 5,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.nagashi_mangan",
+      "definition_ref": {
+        "id": "omi.riichi.definition.nagashi_mangan",
+        "revision": "1"
+      },
+      "role": "special",
+      "unit": "omi.unit.game.point",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Native template han is not an ordinary-han interpretation for the special limit."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 11,
+        "class": "Renhou",
+        "name": "Renhou",
+        "han_open": 0,
+        "han_closed": 5,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.renhou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.renhou_han",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 12,
+        "class": "Pinfu",
+        "name": "Pinfu",
+        "han_open": 0,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.pinfu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.pinfu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 13,
+        "class": "Tanyao",
+        "name": "Tanyao",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.tanyao",
+      "definition_ref": {
+        "id": "omi.riichi.definition.tanyao",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 14,
+        "class": "Iipeiko",
+        "name": "Iipeiko",
+        "han_open": 0,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.iipeikou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.iipeikou",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 15,
+        "class": "Haku",
+        "name": "Yakuhai (haku)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.white_dragon",
+      "definition_ref": {
+        "id": "omi.riichi.definition.white_dragon",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 16,
+        "class": "Hatsu",
+        "name": "Yakuhai (hatsu)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.green_dragon",
+      "definition_ref": {
+        "id": "omi.riichi.definition.green_dragon",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 17,
+        "class": "Chun",
+        "name": "Yakuhai (chun)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.red_dragon",
+      "definition_ref": {
+        "id": "omi.riichi.definition.red_dragon",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 18,
+        "class": "SeatWindEast",
+        "name": "Yakuhai (seat wind east)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.seat_wind_east",
+      "definition_ref": {
+        "id": "omi.riichi.definition.seat_wind_east",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 19,
+        "class": "SeatWindSouth",
+        "name": "Yakuhai (seat wind south)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.seat_wind_south",
+      "definition_ref": {
+        "id": "omi.riichi.definition.seat_wind_south",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 20,
+        "class": "SeatWindWest",
+        "name": "Yakuhai (seat wind west)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.seat_wind_west",
+      "definition_ref": {
+        "id": "omi.riichi.definition.seat_wind_west",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 21,
+        "class": "SeatWindNorth",
+        "name": "Yakuhai (seat wind north)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.seat_wind_north",
+      "definition_ref": {
+        "id": "omi.riichi.definition.seat_wind_north",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 22,
+        "class": "RoundWindEast",
+        "name": "Yakuhai (round wind east)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.round_wind_east",
+      "definition_ref": {
+        "id": "omi.riichi.definition.round_wind_east",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 23,
+        "class": "RoundWindSouth",
+        "name": "Yakuhai (round wind south)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.round_wind_south",
+      "definition_ref": {
+        "id": "omi.riichi.definition.round_wind_south",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 24,
+        "class": "RoundWindWest",
+        "name": "Yakuhai (round wind west)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.round_wind_west",
+      "definition_ref": {
+        "id": "omi.riichi.definition.round_wind_west",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 25,
+        "class": "RoundWindNorth",
+        "name": "Yakuhai (round wind north)",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.round_wind_north",
+      "definition_ref": {
+        "id": "omi.riichi.definition.round_wind_north",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 26,
+        "class": "Sanshoku",
+        "name": "Sanshoku Doujun",
+        "han_open": 1,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.sanshoku_doujun",
+      "definition_ref": {
+        "id": "omi.riichi.definition.sanshoku_doujun",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 27,
+        "class": "Ittsu",
+        "name": "Ittsu",
+        "han_open": 1,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.ittsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.ittsu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 28,
+        "class": "Chantai",
+        "name": "Chantai",
+        "han_open": 1,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chanta",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chanta",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 29,
+        "class": "Honroto",
+        "name": "Honroutou",
+        "han_open": 2,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.honroutou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.honroutou",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 30,
+        "class": "Toitoi",
+        "name": "Toitoi",
+        "han_open": 2,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.toitoi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.toitoi",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 31,
+        "class": "Sanankou",
+        "name": "San Ankou",
+        "han_open": 2,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.sanankou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.sanankou",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 32,
+        "class": "SanKantsu",
+        "name": "San Kantsu",
+        "han_open": 2,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.sankantsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.sankantsu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 33,
+        "class": "SanshokuDoukou",
+        "name": "Sanshoku Doukou",
+        "han_open": 2,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.sanshoku_doukou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.sanshoku_doukou",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 34,
+        "class": "Chiitoitsu",
+        "name": "Chiitoitsu",
+        "han_open": 0,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chiitoitsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chiitoitsu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 35,
+        "class": "Shosangen",
+        "name": "Shou Sangen",
+        "han_open": 2,
+        "han_closed": 2,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.shousangen",
+      "definition_ref": {
+        "id": "omi.riichi.definition.shousangen",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 36,
+        "class": "Honitsu",
+        "name": "Honitsu",
+        "han_open": 2,
+        "han_closed": 3,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.honitsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.honitsu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 37,
+        "class": "Junchan",
+        "name": "Junchan",
+        "han_open": 2,
+        "han_closed": 3,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.junchan",
+      "definition_ref": {
+        "id": "omi.riichi.definition.junchan",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 38,
+        "class": "Ryanpeikou",
+        "name": "Ryanpeikou",
+        "han_open": 0,
+        "han_closed": 3,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.ryanpeikou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.ryanpeikou",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 39,
+        "class": "Chinitsu",
+        "name": "Chinitsu",
+        "han_open": 5,
+        "han_closed": 6,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chinitsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chinitsu",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 100,
+        "class": "KokushiMusou",
+        "name": "Kokushi Musou",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.kokushi_musou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.kokushi_musou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 101,
+        "class": "ChuurenPoutou",
+        "name": "Chuuren Poutou",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chuuren_poutou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chuuren_poutou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 102,
+        "class": "Suuankou",
+        "name": "Suu Ankou",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.suuankou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.suuankou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 103,
+        "class": "Daisangen",
+        "name": "Daisangen",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.daisangen",
+      "definition_ref": {
+        "id": "omi.riichi.definition.daisangen",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 104,
+        "class": "Shousuushii",
+        "name": "Shousuushii",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.shousuushii",
+      "definition_ref": {
+        "id": "omi.riichi.definition.shousuushii",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 105,
+        "class": "Ryuuiisou",
+        "name": "Ryuuiisou",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.ryuuiisou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.ryuuiisou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 106,
+        "class": "Suukantsu",
+        "name": "Suu Kantsu",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.suukantsu",
+      "definition_ref": {
+        "id": "omi.riichi.definition.suukantsu",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 107,
+        "class": "Tsuuiisou",
+        "name": "Tsuu Iisou",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.tsuuiisou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.tsuuiisou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 108,
+        "class": "Chinroutou",
+        "name": "Chinroutou",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chinroutou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chinroutou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 109,
+        "class": "Daisharin",
+        "name": "Daisharin",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.daisharin",
+      "definition_ref": {
+        "id": "omi.riichi.definition.daisharin",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module. Native other_suits settings can rename this ID; non-pinzu variants remain unresolved rather than name-guessed."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 110,
+        "class": "Daichisei",
+        "name": "Daichisei",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.daichisei",
+      "definition_ref": {
+        "id": "omi.riichi.definition.daichisei",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 111,
+        "class": "DaiSuushii",
+        "name": "Dai Suushii",
+        "han_open": 26,
+        "han_closed": 26,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.daisuushii",
+      "definition_ref": {
+        "id": "omi.riichi.definition.daisuushii",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 112,
+        "class": "DaburuKokushiMusou",
+        "name": "Kokushi Musou Juusanmen Matchi",
+        "han_open": 0,
+        "han_closed": 26,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.kokushi_thirteen_wait",
+      "definition_ref": {
+        "id": "omi.riichi.definition.kokushi_thirteen_wait",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 113,
+        "class": "SuuankouTanki",
+        "name": "Suu Ankou Tanki",
+        "han_open": 0,
+        "han_closed": 26,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.suuankou_tanki",
+      "definition_ref": {
+        "id": "omi.riichi.definition.suuankou_tanki",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 114,
+        "class": "DaburuChuurenPoutou",
+        "name": "Daburu Chuuren Poutou",
+        "han_open": 0,
+        "han_closed": 26,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.pure_chuuren_poutou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.pure_chuuren_poutou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 115,
+        "class": "Tenhou",
+        "name": "Tenhou",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.tenhou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.tenhou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 116,
+        "class": "Chiihou",
+        "name": "Chiihou",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.chiihou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.chiihou",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 117,
+        "class": "RenhouYakuman",
+        "name": "Renhou (yakuman)",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.renhou",
+      "definition_ref": {
+        "id": "omi.riichi.definition.renhou_yakuman",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 118,
+        "class": "Sashikomi",
+        "name": "Sashikomi",
+        "han_open": 0,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.sashikomi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.sashikomi",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 119,
+        "class": "Paarenchan",
+        "name": "Paarenchan",
+        "han_open": 13,
+        "han_closed": 13,
+        "is_yakuman": true,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.paarenchan",
+      "definition_ref": {
+        "id": "omi.riichi.definition.paarenchan",
+        "revision": "1"
+      },
+      "role": "yakuman",
+      "unit": "omi.unit.riichi.yakuman",
+      "coverage": {
+        "relation": "concept",
+        "module_ref": {
+          "state": "not_applicable"
+        },
+        "parameters_required": false,
+        "note": "Concept-level mapping only; optional/local rule is outside the executable OMI hand-value module. Native values can multiply with the consecutive-win count and must not be treated as a fixed award."
+      },
+      "amount_normalization": "Actual-yakuman native han is divided by thirteen to obtain multipliers; ordinary han and counted bonus contributions retain their unit. Native values and caps remain separate evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 120,
+        "class": "Dora",
+        "name": "Dora",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.dora",
+      "definition_ref": {
+        "id": "omi.riichi.definition.dora",
+        "revision": "1"
+      },
+      "role": "bonus",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 121,
+        "class": "AkaDora",
+        "name": "Aka Dora",
+        "han_open": 1,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.aka_dora",
+      "definition_ref": {
+        "id": "omi.riichi.definition.aka_dora",
+        "revision": "1"
+      },
+      "role": "bonus",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native": {
+        "id": 122,
+        "class": "UraDora",
+        "name": "Ura Dora",
+        "han_open": 0,
+        "han_closed": 1,
+        "is_yakuman": false,
+        "values_are_initial_templates": true
+      },
+      "concept_id": "omi.riichi.award.ura_dora",
+      "definition_ref": {
+        "id": "omi.riichi.definition.ura_dora",
+        "revision": "1"
+      },
+      "role": "bonus",
+      "unit": "omi.unit.riichi.han",
+      "coverage": {
+        "relation": "module_definition",
+        "module_ref": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        },
+        "parameters_required": true,
+        "note": "Exact concept and module-scoped definition; recognition and value depend on the requested module parameters."
+      },
+      "amount_normalization": "Awarded native ordinary han or counted bonus contribution under the exact requested parameters; initial template values are not asserted result values."
+    }
+  ]
+}

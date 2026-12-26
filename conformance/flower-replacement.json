@@ -1,0 +1,101 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-flower-replacement",
+  "source": {
+    "kind": "synthetic",
+    "provenance": "Original OMI interchange case. Event payloads use an illustrative local vocabulary."
+  },
+  "rules": {
+    "id": "example.flower-replacement",
+    "revision": "1",
+    "family": "example.flower-replacement",
+    "players": 4,
+    "tile_inventory_ref": {
+      "id": "example.tiles.144",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "example.flower-replacement.record",
+        "revision": "1",
+        "parameters": {
+          "concealed_size": 16,
+          "bonus_tiles": 8
+        }
+      }
+    },
+    "provenance": {
+      "kind": "synthetic"
+    }
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    },
+    {
+      "seat": 3
+    }
+  ],
+  "profiles": [
+    "core.record",
+    "example.flower-replacement.record"
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "start",
+      "data": {
+        "hand": "h1",
+        "dealer": 1,
+        "initial_counts": [
+          16,
+          17,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "expose_bonus",
+      "data": {
+        "seat": 1,
+        "piece": "梅"
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "draw_replacement",
+      "data": {
+        "seat": 1,
+        "piece": {
+          "state": "hidden"
+        }
+      }
+    },
+    {
+      "event_id": "e3",
+      "seq": 3,
+      "type": "discard",
+      "data": {
+        "seat": 1,
+        "piece": "東",
+        "origin": {
+          "state": "missing"
+        }
+      }
+    }
+  ],
+  "analyses": [],
+  "extensions": []
+}

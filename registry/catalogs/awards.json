@@ -1,0 +1,3059 @@
+{
+  "id": "omi.riichi.awards",
+  "revision": "1",
+  "status": "experimental",
+  "purpose": "Finite riichi award concepts and rule-scoped definitions; entries do not imply execution support.",
+  "provenance": {
+    "publisher": "OMI project",
+    "method": "Original semantic descriptions and translations, with factual pinned-provider metadata.",
+    "sources": [
+      "https://github.com/MahjongRepository/mahjong/tree/27ee0f926132d0659e83a26540ce996b09fe4257"
+    ],
+    "upstream_version": "mahjong==2.0.0",
+    "rulebook_certification": false
+  },
+  "unit_catalog_ref": {
+    "id": "omi.riichi.units",
+    "revision": "1"
+  },
+  "concepts": [
+    {
+      "id": "omi.riichi.award.menzen_tsumo",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.riichi",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.open_riichi",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.ippatsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chankan",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.rinshan",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.haitei",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.houtei",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.double_riichi",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": [
+        "omi.riichi.award.riichi"
+      ]
+    },
+    {
+      "id": "omi.riichi.award.double_open_riichi",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": [
+        "omi.riichi.award.open_riichi"
+      ]
+    },
+    {
+      "id": "omi.riichi.award.nagashi_mangan",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.renhou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.pinfu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.tanyao",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.iipeikou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.white_dragon",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.green_dragon",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.red_dragon",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.seat_wind_east",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.seat_wind_south",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.seat_wind_west",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.seat_wind_north",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.round_wind_east",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.round_wind_south",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.round_wind_west",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.round_wind_north",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.sanshoku_doujun",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.ittsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chanta",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.honroutou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.toitoi",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.sanankou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.sankantsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.sanshoku_doukou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chiitoitsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.shousangen",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.honitsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.junchan",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.ryanpeikou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chinitsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.kokushi_musou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chuuren_poutou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.suuankou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.daisangen",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.shousuushii",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.ryuuiisou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.suukantsu",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.tsuuiisou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chinroutou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.daisharin",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.daichisei",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": [
+        "omi.riichi.award.tsuuiisou"
+      ]
+    },
+    {
+      "id": "omi.riichi.award.daisuushii",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.kokushi_thirteen_wait",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": [
+        "omi.riichi.award.kokushi_musou"
+      ]
+    },
+    {
+      "id": "omi.riichi.award.suuankou_tanki",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": [
+        "omi.riichi.award.suuankou"
+      ]
+    },
+    {
+      "id": "omi.riichi.award.pure_chuuren_poutou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": [
+        "omi.riichi.award.chuuren_poutou"
+      ]
+    },
+    {
+      "id": "omi.riichi.award.tenhou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.chiihou",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.sashikomi",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.paarenchan",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.dora",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.aka_dora",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    },
+    {
+      "id": "omi.riichi.award.ura_dora",
+      "scope": "Riichi-only semantic concept; no cross-family equivalence is asserted.",
+      "broader": []
+    }
+  ],
+  "definitions": [
+    {
+      "id": "omi.riichi.definition.menzen_tsumo",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.menzen_tsumo",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed winning hand won by self-draw.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.riichi",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.riichi",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An explicitly asserted accepted riichi declaration on a closed hand; declaration legality is outside catalog lookup.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [
+          "omi.riichi.award.double_riichi"
+        ],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.open_riichi",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.open_riichi",
+      "role": "yaku",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local rule awards an openly revealed riichi declaration; this module does not implement that rule.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.ippatsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.ippatsu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted uninterrupted one-shot win after riichi; calls and the relevant kan interrupt the opportunity.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chankan",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chankan",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted winning response to an eligible kan; concealed-kan restrictions need rule adjudication.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.rinshan",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.rinshan",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted self-draw from a kan replacement draw; an eligible declared kan must be present.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.haitei",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.haitei",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted self-draw on the final eligible live-wall tile.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.houtei",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.houtei",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted ron on the final eligible discard.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.double_riichi",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.double_riichi",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted first-turn riichi declaration before an interrupting call; replaces the ordinary riichi contribution.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.double_open_riichi",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.double_open_riichi",
+      "role": "yaku",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local rule combines first-turn riichi with revealing the hand; this module does not implement it.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 3
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.nagashi_mangan",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.nagashi_mangan",
+      "role": "special",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local draw-end award depends on an unclaimed all-terminal-and-honor river and rule-specific settlement, rather than a normal winning hand.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.game.point",
+        "closed": {
+          "kind": "special_limit",
+          "limit": "mangan",
+          "ordinary_han_interpretation": false
+        },
+        "open": {
+          "kind": "special_limit",
+          "limit": "mangan",
+          "ordinary_han_interpretation": false
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.renhou_han",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.renhou",
+      "role": "yaku",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local first-go-around non-dealer ron award; interruption, timing and hand requirements remain tied to the local definition.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 5
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.pinfu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.pinfu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed ordinary hand with four sequences, a non-valued pair and a two-sided winning wait.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.tanyao",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.tanyao",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "All hand tiles are suited ranks two through eight; open eligibility depends on open_tanyao.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "parameter",
+          "parameter": "open_tanyao",
+          "when_true": 1,
+          "when_false": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.iipeikou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.iipeikou",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed ordinary hand contains a pair of identical sequences in one suit; the higher two-pair award replaces this award.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [
+          "omi.riichi.award.ryanpeikou"
+        ],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.white_dragon",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.white_dragon",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A triplet or kan of white dragons contributes one qualifying han.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.green_dragon",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.green_dragon",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A triplet or kan of green dragons contributes one qualifying han.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.red_dragon",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.red_dragon",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A triplet or kan of red dragons contributes one qualifying han.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.seat_wind_east",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.seat_wind_east",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An East triplet or kan when the winning player has East seat wind.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.seat_wind_south",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.seat_wind_south",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A South triplet or kan when the winning player has South seat wind.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.seat_wind_west",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.seat_wind_west",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A West triplet or kan when the winning player has West seat wind.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.seat_wind_north",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.seat_wind_north",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A North triplet or kan when the winning player has North seat wind.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.round_wind_east",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.round_wind_east",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An East triplet or kan when the round wind is East; it may stack with the seat-wind contribution.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.round_wind_south",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.round_wind_south",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A South triplet or kan when the round wind is South; it may stack with the seat-wind contribution.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.round_wind_west",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.round_wind_west",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A West triplet or kan when the round wind is West; it may stack with the seat-wind contribution.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.round_wind_north",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.round_wind_north",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A North triplet or kan when the round wind is North; it may stack with the seat-wind contribution.",
+        "closed_only": false,
+        "context_requirements": [
+          "Explicit player wind and round wind."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.sanshoku_doujun",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.sanshoku_doujun",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The ordinary decomposition contains the same three-rank sequence in all three suits.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.ittsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.ittsu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The ordinary decomposition contains the one-two-three, four-five-six and seven-eight-nine sequences in one suit.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chanta",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chanta",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Every group and the pair contain a terminal or honor; an ordinary decomposition includes a sequence and an honor.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.junchan",
+          "omi.riichi.award.honroutou"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.honroutou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.honroutou",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Every tile is a terminal or honor; the hand may use ordinary triplet groups or seven distinct pairs.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [
+          "omi.riichi.award.toitoi",
+          "omi.riichi.award.chiitoitsu"
+        ],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.toitoi",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.toitoi",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An ordinary decomposition consists of four triplet-or-kan groups and a pair.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [
+          "omi.riichi.award.sanankou"
+        ],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.sanankou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.sanankou",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Three triplet-or-kan groups remain concealed; a triplet completed by ron does not count as concealed for this award.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.sankantsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.sankantsu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The winning ordinary hand contains three declared kans.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.suukantsu"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.sanshoku_doukou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.sanshoku_doukou",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The ordinary decomposition contains triplets or kans of the same suited rank in all three suits.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chiitoitsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chiitoitsu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed hand has exactly seven distinct tile-kind pairs; four identical tiles are not two pairs.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.shousangen",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.shousangen",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Two dragon kinds form triplet-or-kan groups and the third dragon kind forms the pair.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [
+          "omi.riichi.award.white_dragon",
+          "omi.riichi.award.green_dragon",
+          "omi.riichi.award.red_dragon"
+        ],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.honitsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.honitsu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The hand uses one suited family together with at least one honor tile.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 3
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.chinitsu"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.junchan",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.junchan",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Every ordinary group and the pair contain a suited terminal, there are no honors, and a sequence is present.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 3
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 2
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.chanta",
+          "omi.riichi.award.honroutou"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.ryanpeikou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.ryanpeikou",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed ordinary decomposition contains two pairs of identical sequences; it replaces one repeated sequence and is not seven-pairs scoring.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 3
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chinitsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chinitsu",
+      "role": "yaku",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "All tiles belong to one suited family and no honor is present.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "fixed",
+          "amount": 6
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 5
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.honitsu"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.kokushi_musou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.kokushi_musou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed hand has all thirteen terminal-and-honor kinds with one duplicated kind; the thirteen-sided wait has its own narrower concept.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [
+          "omi.riichi.award.kokushi_thirteen_wait"
+        ],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chuuren_poutou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chuuren_poutou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "A closed one-suit hand contains the nine-gates pattern plus one extra tile; a pure nine-sided pre-win wait has a narrower concept.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [
+          "omi.riichi.award.pure_chuuren_poutou"
+        ],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.suuankou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.suuankou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "All four ordinary triplet-or-kan groups are concealed; ron may qualify only when the winning tile completes the pair, represented separately.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [
+          "omi.riichi.award.suuankou_tanki"
+        ],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.daisangen",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.daisangen",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "All three dragon kinds form triplet-or-kan groups in the winning hand.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.shousuushii",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.shousuushii",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Three wind kinds form triplet-or-kan groups and the fourth wind kind forms the pair.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.daisuushii"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.ryuuiisou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.ryuuiisou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The hand uses only two, three, four, six and eight of souzu and green dragons; green dragons are not required.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.suukantsu",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.suukantsu",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The winning ordinary hand contains four declared kans.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.sankantsu"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.tsuuiisou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.tsuuiisou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Every tile is an honor; the local seven-honor-pairs variant is separately cataloged.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chinroutou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chinroutou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Every tile is a suited one or nine, with no honor tile.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.daisharin",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.daisharin",
+      "role": "yakuman",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "The local pinzu pattern consists of pairs of each rank two through eight; other-suit variants require a different reviewed scope.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.daichisei",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.daichisei",
+      "role": "yakuman",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local yakuman recognizes one pair of every honor kind; it is not enabled by the current hand-value module.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.daisuushii",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.daisuushii",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "All four wind kinds form triplet-or-kan groups; its multiplier is controlled by double_yakuman.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "parameter",
+          "parameter": "double_yakuman",
+          "when_true": 2,
+          "when_false": 1
+        },
+        "open": {
+          "kind": "parameter",
+          "parameter": "double_yakuman",
+          "when_true": 2,
+          "when_false": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [
+          "omi.riichi.award.shousuushii"
+        ],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.kokushi_thirteen_wait",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.kokushi_thirteen_wait",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Before the winning tile, the closed hand has one of every terminal-and-honor kind and waits on all thirteen kinds.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "parameter",
+          "parameter": "double_yakuman",
+          "when_true": 2,
+          "when_false": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.suuankou_tanki",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.suuankou_tanki",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The four concealed triplet-or-kan pattern is won by completing its pair.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "parameter",
+          "parameter": "double_yakuman",
+          "when_true": 2,
+          "when_false": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.pure_chuuren_poutou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.pure_chuuren_poutou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "The closed hand before the winning tile is the exact nine-gates pattern, producing a nine-sided wait.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "parameter",
+          "parameter": "double_yakuman",
+          "when_true": 2,
+          "when_false": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.tenhou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.tenhou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted dealer win on the initial draw before later-turn actions.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.chiihou",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.chiihou",
+      "role": "yakuman",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "An asserted non-dealer win on the initial self-draw before an interrupting call.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.renhou_yakuman",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.renhou",
+      "role": "yakuman",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local rule values first-go-around non-dealer ron as yakuman; this is a different definition from ordinary-han Renhou.",
+        "closed_only": true,
+        "context_requirements": [
+          "Explicit situational assertion; catalog lookup does not validate its historical truth or win legality."
+        ],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.sashikomi",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.sashikomi",
+      "role": "yakuman",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local open-riichi intentional-deal-in award requires its own rule and eligibility adjudication.",
+        "closed_only": true,
+        "context_requirements": [],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "fixed",
+          "amount": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.paarenchan",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.paarenchan",
+      "role": "yakuman",
+      "module_ref": {
+        "state": "not_applicable"
+      },
+      "recognition": {
+        "description": "A local consecutive dealer-win award depends on an asserted count and rule-specific threshold and yaku requirements.",
+        "closed_only": false,
+        "context_requirements": [],
+        "scope": "Provider concept metadata only; no executable OMI definition."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.yakuman",
+        "closed": {
+          "kind": "local_count",
+          "basis": "asserted_paarenchan_count",
+          "amount_per_unit": 1,
+          "executable": false
+        },
+        "open": {
+          "kind": "local_count",
+          "basis": "asserted_paarenchan_count",
+          "amount_per_unit": 1,
+          "executable": false
+        },
+        "parameter_scope": {
+          "state": "not_applicable"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "not_implemented",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.dora",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.dora",
+      "role": "bonus",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Count matching bonus tiles designated by exposed indicators under the riichi indicator-successor convention.",
+        "closed_only": false,
+        "context_requirements": [
+          "Complete winning-hand inventory and required indicators; no qualifying yaku supplied by this bonus alone."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "count",
+          "basis": "exposed_indicator_matches",
+          "amount_per_tile": 1
+        },
+        "open": {
+          "kind": "count",
+          "basis": "exposed_indicator_matches",
+          "amount_per_tile": 1
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.aka_dora",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.aka_dora",
+      "role": "bonus",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Count red fives present in the complete winning hand when the aka_dora policy is enabled.",
+        "closed_only": false,
+        "context_requirements": [
+          "Complete winning-hand inventory and required indicators; no qualifying yaku supplied by this bonus alone."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "count",
+          "basis": "red_fives",
+          "amount_per_tile": 1,
+          "requires_parameter": "aka_dora"
+        },
+        "open": {
+          "kind": "count",
+          "basis": "red_fives",
+          "amount_per_tile": 1,
+          "requires_parameter": "aka_dora"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    },
+    {
+      "id": "omi.riichi.definition.ura_dora",
+      "revision": "1",
+      "concept_id": "omi.riichi.award.ura_dora",
+      "role": "bonus",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "recognition": {
+        "description": "Count matching bonus tiles designated by actual hidden indicators for an eligible riichi hand.",
+        "closed_only": true,
+        "context_requirements": [
+          "Complete winning-hand inventory and required indicators; no qualifying yaku supplied by this bonus alone."
+        ],
+        "scope": "Supported complete hand contexts; legal eligibility requires separate adjudication."
+      },
+      "valuation": {
+        "unit": "omi.unit.riichi.han",
+        "closed": {
+          "kind": "count",
+          "basis": "actual_hidden_indicator_matches",
+          "amount_per_tile": 1
+        },
+        "open": {
+          "kind": "ineligible"
+        },
+        "parameter_scope": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1"
+        }
+      },
+      "interactions": {
+        "superseded_by": [],
+        "incompatible_in_same_interpretation": [],
+        "may_stack_with": [],
+        "candidate_interpretation_policy": "Award instances attach to the selected interpretation. Same tiles may have other interpretations; labels do not merge those results.",
+        "yakuman_policy": "Ordinary qualifying yaku and bonus han do not contribute to actual-yakuman payment; yakuman stacking and cap follow the requested module."
+      },
+      "execution": {
+        "status": "module_defined",
+        "note": "Catalog presence is not a provider capability or independent conformance assertion."
+      }
+    }
+  ]
+}

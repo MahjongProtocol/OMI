@@ -1,0 +1,138 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-exchange-and-continue",
+  "source": {
+    "kind": "synthetic",
+    "provenance": "Original OMI interchange case. Event payloads use an illustrative local vocabulary."
+  },
+  "rules": {
+    "id": "example.exchange-and-continue",
+    "revision": "1",
+    "family": "example.exchange-and-continue",
+    "players": 4,
+    "tile_inventory_ref": {
+      "id": "example.tiles.108",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "example.exchange-and-continue.record",
+        "revision": "1",
+        "parameters": {
+          "exchange_count": 3,
+          "winner_leaves": true
+        }
+      }
+    },
+    "provenance": {
+      "kind": "synthetic"
+    }
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    },
+    {
+      "seat": 3
+    }
+  ],
+  "profiles": [
+    "core.record",
+    "example.exchange-and-continue.record"
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "start",
+      "data": {
+        "hand": "h1",
+        "deal": {
+          "state": "missing"
+        }
+      }
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "exchange",
+      "data": {
+        "direction": "left",
+        "sets": [
+          {
+            "state": "hidden"
+          },
+          {
+            "state": "hidden"
+          },
+          {
+            "state": "hidden"
+          },
+          {
+            "state": "hidden"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "missing_suits",
+      "data": {
+        "seats": [
+          "dots",
+          "characters",
+          "bamboo",
+          "dots"
+        ]
+      }
+    },
+    {
+      "event_id": "e3",
+      "seq": 3,
+      "type": "win",
+      "data": {
+        "winner": 2,
+        "payer": 1,
+        "deltas": [
+          0,
+          -4,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "event_id": "e4",
+      "seq": 4,
+      "type": "continue",
+      "data": {
+        "active": [
+          0,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "event_id": "e5",
+      "seq": 5,
+      "type": "draw",
+      "data": {
+        "seat": 3,
+        "piece": {
+          "state": "hidden"
+        }
+      }
+    }
+  ],
+  "analyses": [],
+  "extensions": []
+}

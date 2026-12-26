@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:learning-prediction:experimental-v2",
+  "title": "Model estimates conditioned on an explicit riichi objective",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "event_ref",
+    "actor",
+    "model_ref",
+    "perspective",
+    "metric",
+    "objective",
+    "scale",
+    "entries"
+  ],
+  "properties": {
+    "type": {
+      "const": "learning.prediction.experimental.v2"
+    },
+    "event_ref": {
+      "$ref": "#/$defs/token"
+    },
+    "actor": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "model_ref": {
+      "$ref": "#/$defs/ref"
+    },
+    "perspective": {
+      "enum": [
+        "actor",
+        "privileged"
+      ]
+    },
+    "metric": {
+      "enum": [
+        "selection_probability",
+        "logit",
+        "action_value"
+      ]
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rank_pt",
+        "score_basis",
+        "score_rate",
+        "tie_policy",
+        "precision",
+        "chip_pt",
+        "top_pt"
+      ],
+      "properties": {
+        "rank_pt": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": -10000,
+            "maximum": 10000
+          }
+        },
+        "score_basis": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "score_rate": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "tie_policy": {
+          "enum": [
+            "seat_order",
+            "share"
+          ]
+        },
+        "precision": {
+          "enum": [
+            "exact",
+            "centi_toward_zero"
+          ]
+        },
+        "chip_pt": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "top_pt": {
+          "type": "integer",
+          "minimum": -10000,
+          "maximum": 10000
+        }
+      }
+    },
+    "unit": {
+      "$ref": "#/$defs/token"
+    },
+    "horizon": {
+      "enum": [
+        "hand",
+        "game"
+      ]
+    },
+    "scale": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "amount"
+        ],
+        "properties": {
+          "action": {
+            "type": "object",
+            "description": "Must equal one candidate from the matching decision."
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "metric": {
+        "const": "action_value"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "unit",
+      "horizon"
+    ]
+  },
+  "else": {
+    "properties": {
+      "unit": false,
+      "horizon": false
+    }
+  },
+  "$defs": {
+    "token": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/token"
+        },
+        "revision": {
+          "$ref": "#/$defs/token"
+        }
+      }
+    }
+  }
+}

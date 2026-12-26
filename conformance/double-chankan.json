@@ -1,0 +1,569 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-kan",
+  "rules": {
+    "id": "omi.riichi.configured.b18dcecaaffd0cd1cd41bff761420890dccf5774060353b996b5e6db254ac4e7",
+    "revision": "1",
+    "family": "riichi",
+    "players": 4,
+    "tile_inventory_ref": {
+      "id": "omi.tiles.riichi136.red3",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "omi.riichi.record",
+        "revision": "2",
+        "parameters": {
+          "chi_allowed": true,
+          "nuki": "none",
+          "riichi_deposit": 1000,
+          "closed_kan_visibility": "kind-only",
+          "dealer_first_discard": "actual",
+          "rob_added_kan": true,
+          "rob_north": false,
+          "kan_dora": "delayed_open"
+        }
+      },
+      "hand_value": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1",
+        "parameters": {
+          "open_tanyao": true,
+          "aka_dora": true,
+          "double_yakuman": true,
+          "kazoe_limit": "yakuman",
+          "kiriage": false,
+          "double_wind_pair_fu": 4,
+          "open_no_fu_adjustment": 2,
+          "seven_pairs_fu": 25,
+          "pinfu_tsumo_fu": 20,
+          "fu_rounding": 10,
+          "yakuman_cap": 6,
+          "selection": "highest_base_points"
+        }
+      },
+      "settlement": {
+        "id": "omi.riichi.payments4",
+        "revision": "1",
+        "parameters": {
+          "honba_ron": 300,
+          "honba_tsumo_per_payer": 100,
+          "riichi_deposit": 1000,
+          "rounding": 100
+        }
+      },
+      "match": {
+        "id": "omi.riichi.match-context",
+        "revision": "1",
+        "parameters": {
+          "length": "south",
+          "multi_ron": "all",
+          "triple_ron": "abort",
+          "riichi_sticks": "first_winner",
+          "honba": "each_winner",
+          "pao": "none"
+        }
+      }
+    },
+    "provenance": {}
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    },
+    {
+      "seat": 3
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "start_game",
+      "data": {}
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "start_hand",
+      "data": {
+        "hand_id": "h",
+        "dealer": 0,
+        "round_wind": "S",
+        "hand_number": 1,
+        "scores": [
+          25000,
+          25000,
+          25000,
+          25000
+        ],
+        "riichi_sticks": 0,
+        "honba": 0,
+        "hands": [
+          [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1s",
+            "2s",
+            "3s",
+            "E"
+          ],
+          [
+            "5p",
+            "5p",
+            "1m",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "P"
+          ],
+          [
+            "1p",
+            "1p",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "6p",
+            "7p",
+            "2m",
+            "3m",
+            "4m",
+            "N",
+            "N"
+          ],
+          [
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "6p",
+            "7p",
+            "W",
+            "W"
+          ]
+        ],
+        "dora_indicator": "C"
+      },
+      "source": {
+        "tile_ids": {
+          "hands": [
+            [
+              "p0_0",
+              "p0_1",
+              "p0_2",
+              "p0_3",
+              "p0_4",
+              "p0_5",
+              "p0_6",
+              "p0_7",
+              "p0_8",
+              "p0_9",
+              "p0_10",
+              "p0_11",
+              "p0_12"
+            ],
+            [
+              "p1_0",
+              "p1_1",
+              "p1_2",
+              "p1_3",
+              "p1_4",
+              "p1_5",
+              "p1_6",
+              "p1_7",
+              "p1_8",
+              "p1_9",
+              "p1_10",
+              "p1_11",
+              "p1_12"
+            ],
+            [
+              "p2_0",
+              "p2_1",
+              "p2_2",
+              "p2_3",
+              "p2_4",
+              "p2_5",
+              "p2_6",
+              "p2_7",
+              "p2_8",
+              "p2_9",
+              "p2_10",
+              "p2_11",
+              "p2_12"
+            ],
+            [
+              "p3_0",
+              "p3_1",
+              "p3_2",
+              "p3_3",
+              "p3_4",
+              "p3_5",
+              "p3_6",
+              "p3_7",
+              "p3_8",
+              "p3_9",
+              "p3_10",
+              "p3_11",
+              "p3_12"
+            ]
+          ],
+          "dora_indicator": "marker"
+        }
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "5p"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d2"
+        }
+      }
+    },
+    {
+      "event_id": "e3",
+      "seq": 3,
+      "type": "discard",
+      "data": {
+        "actor": 0,
+        "tile": "5p",
+        "tsumogiri": true
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d2"
+        }
+      }
+    },
+    {
+      "event_id": "e4",
+      "seq": 4,
+      "type": "pon",
+      "data": {
+        "actor": 1,
+        "target": 0,
+        "tile": "5p",
+        "consumed": [
+          "5p",
+          "5p"
+        ]
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d2",
+          "consumed": [
+            "p1_0",
+            "p1_1"
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "e5",
+      "seq": 5,
+      "type": "discard",
+      "data": {
+        "actor": 1,
+        "tile": "P",
+        "tsumogiri": false
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "p1_12"
+        }
+      }
+    },
+    {
+      "event_id": "e6",
+      "seq": 6,
+      "type": "draw",
+      "data": {
+        "actor": 2,
+        "tile": "S"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d6"
+        }
+      }
+    },
+    {
+      "event_id": "e7",
+      "seq": 7,
+      "type": "riichi_declared",
+      "data": {
+        "actor": 2
+      }
+    },
+    {
+      "event_id": "e8",
+      "seq": 8,
+      "type": "discard",
+      "data": {
+        "actor": 2,
+        "tile": "S",
+        "tsumogiri": true
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d6"
+        }
+      }
+    },
+    {
+      "event_id": "e9",
+      "seq": 9,
+      "type": "riichi_accepted",
+      "data": {
+        "actor": 2
+      }
+    },
+    {
+      "event_id": "e10",
+      "seq": 10,
+      "type": "draw",
+      "data": {
+        "actor": 3,
+        "tile": "F"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d10"
+        }
+      }
+    },
+    {
+      "event_id": "e11",
+      "seq": 11,
+      "type": "discard",
+      "data": {
+        "actor": 3,
+        "tile": "F",
+        "tsumogiri": true
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d10"
+        }
+      }
+    },
+    {
+      "event_id": "e12",
+      "seq": 12,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "E"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d12"
+        }
+      }
+    },
+    {
+      "event_id": "e13",
+      "seq": 13,
+      "type": "discard",
+      "data": {
+        "actor": 0,
+        "tile": "E",
+        "tsumogiri": true
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d12"
+        }
+      }
+    },
+    {
+      "event_id": "e14",
+      "seq": 14,
+      "type": "draw",
+      "data": {
+        "actor": 1,
+        "tile": "5pr"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d14"
+        }
+      }
+    },
+    {
+      "event_id": "e15",
+      "seq": 15,
+      "type": "added_kan",
+      "data": {
+        "actor": 1,
+        "tile": "5pr",
+        "consumed": [
+          "5p",
+          "5p",
+          "5p"
+        ]
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d14",
+          "consumed": [
+            "p1_0",
+            "p1_1",
+            "d2"
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "e16",
+      "seq": 16,
+      "type": "win",
+      "data": {
+        "actor": 2,
+        "target": 1,
+        "deltas": [
+          0,
+          -12000,
+          13000,
+          0
+        ],
+        "ura_indicators": [
+          "W"
+        ],
+        "tile": "5pr"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d14",
+          "ura_indicators": [
+            "ura1"
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "e17",
+      "seq": 17,
+      "type": "win",
+      "data": {
+        "actor": 3,
+        "target": 1,
+        "tile": "5pr",
+        "deltas": [
+          0,
+          -8000,
+          0,
+          8000
+        ]
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "d14"
+        }
+      }
+    },
+    {
+      "event_id": "e18",
+      "seq": 18,
+      "type": "end_hand",
+      "data": {}
+    },
+    {
+      "event_id": "e19",
+      "seq": 19,
+      "type": "end_game",
+      "data": {}
+    }
+  ],
+  "source": {
+    "kind": "synthetic",
+    "provenance": "Original OMI paired ron on an attempted upgrade. Synthetic state and transfers."
+  },
+  "profiles": [
+    "core.record"
+  ],
+  "extensions": [],
+  "analyses": [
+    {
+      "type": "learning.decision.experimental.v1",
+      "event_ref": "e15",
+      "basis": "simulation",
+      "actor": 2,
+      "candidates": {
+        "state": "known",
+        "value": [
+          {
+            "type": "pass"
+          },
+          {
+            "type": "win"
+          }
+        ]
+      },
+      "response": {
+        "state": "known",
+        "value": {
+          "type": "win"
+        }
+      },
+      "resolution": "applied"
+    },
+    {
+      "type": "learning.decision.experimental.v1",
+      "event_ref": "e15",
+      "basis": "simulation",
+      "actor": 3,
+      "candidates": {
+        "state": "known",
+        "value": [
+          {
+            "type": "pass"
+          },
+          {
+            "type": "win"
+          }
+        ]
+      },
+      "response": {
+        "state": "known",
+        "value": {
+          "type": "win"
+        }
+      },
+      "resolution": "applied"
+    }
+  ]
+}

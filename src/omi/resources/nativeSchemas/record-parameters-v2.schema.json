@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:riichi-record-parameters:2",
+  "title": "Riichi record module revision 2 parameters",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "chi_allowed": {
+      "enum": [
+        true,
+        false
+      ]
+    },
+    "nuki": {
+      "enum": [
+        "none",
+        "north-own-draw"
+      ]
+    },
+    "riichi_deposit": {
+      "enum": [
+        1000
+      ]
+    },
+    "closed_kan_visibility": {
+      "enum": [
+        "kind-only"
+      ]
+    },
+    "rob_added_kan": {
+      "enum": [
+        true,
+        false
+      ]
+    },
+    "dealer_first_discard": {
+      "enum": [
+        "actual",
+        "always_hand"
+      ]
+    },
+    "rob_north": {
+      "enum": [
+        true,
+        false
+      ]
+    },
+    "kan_dora": {
+      "enum": [
+        "immediate",
+        "delayed_open"
+      ]
+    }
+  },
+  "required": [
+    "chi_allowed",
+    "nuki",
+    "riichi_deposit",
+    "closed_kan_visibility",
+    "rob_added_kan",
+    "dealer_first_discard",
+    "rob_north",
+    "kan_dora"
+  ]
+}

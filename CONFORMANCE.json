@@ -1,0 +1,90 @@
+{
+  "format_version": "0.2.0-draft.1",
+  "suite_version": "0.3.0-beta.1",
+  "implementation": {
+    "distribution": "open-mahjong-interoperability",
+    "version": "0.3.0b1",
+    "state": "reference",
+    "maturity": "experimental"
+  },
+  "rules": [
+    {
+      "id": "riichi4-standard",
+      "version": "0.1.0-draft.1"
+    }
+  ],
+  "modules": [
+    "core.record.archive",
+    "core.record.references",
+    "mjai-original-v1.scoped-conversion",
+    "mortal-event-v1.scoped-conversion",
+    "riichi4.bounded-replay",
+    "riichi4.conservative-player-view.v1",
+    "riichi4.asserted-context-scoring",
+    "learning.observed-discard.experimental.v1",
+    "cli.local",
+    "riichi3.bounded-replay",
+    "riichi3.conservative-player-view.v1",
+    "riichi4.conservative-player-view.v2",
+    "riichi4.hand-value-only",
+    "omi.riichi4.win-conditions@1",
+    "riichi.optional-copy-audit",
+    "riichi.optional-shape-audit",
+    "learning.decision.experimental.v1",
+    "learning.outcome.experimental.v1",
+    "observed-discards-jsonl.v1",
+    "core.archive-only",
+    "learning.prediction.experimental.v1",
+    "learning.prediction.experimental.v2",
+    "learning.recorded-transition.experimental.v1",
+    "omi.riichi.record@2",
+    "omi.riichi.match-context@1",
+    "riichilab-log-v1.scoped-conversion",
+    "omi.riichi4.win-conditions@2",
+    "omi.riichi.ordinary-ron@1",
+    "omi.riichi.closed-bonus@1",
+    "omi.riichi.direct-pt@1",
+    "learning.forecast.experimental.v1",
+    "learning.branches.experimental.v1",
+    "learning.seat-streams.experimental.v1",
+    "learning.privileged-teacher.experimental.v1",
+    "riichi.local-agent.v1"
+  ],
+  "independent_implementation_verified": false,
+  "external_adopters_verified": false,
+  "accredited_standard": false,
+  "limitations_reference": "docs/compatibility.md",
+  "evidence_reference": "docs/verification.md",
+  "supported_format_versions": [
+    "0.1.0-draft.1",
+    "0.2.0-draft.1"
+  ],
+  "native_rule_profiles": [
+    {
+      "id": "omi.riichi3.reference",
+      "revision": "1",
+      "players": 3
+    },
+    {
+      "id": "omi.riichi4.fu2",
+      "revision": "1",
+      "players": 4
+    },
+    {
+      "id": "omi.riichi4.no-open-tanyao",
+      "revision": "1",
+      "players": 4
+    },
+    {
+      "id": "omi.riichi4.reference",
+      "revision": "1",
+      "players": 4
+    }
+  ],
+  "exchange_cases": "conformance/cases.json",
+  "tools": {
+    "python": "reference-sdk",
+    "javascript": "archive-links-award-lookup-and-local-policy-example",
+    "riichienv": "optional per-seat adapter for 0.4.12"
+  }
+}

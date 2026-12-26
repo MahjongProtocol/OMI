@@ -1,0 +1,632 @@
+{
+  "id": "omi.riichi.fu-reasons",
+  "revision": "1",
+  "status": "experimental",
+  "purpose": "Justified reason normalization; native detail alone supplies no selected group attribution.",
+  "provenance": {
+    "publisher": "OMI project",
+    "method": "Original semantic descriptions and translations, with factual pinned-provider metadata.",
+    "sources": [
+      "https://github.com/MahjongRepository/mahjong/tree/27ee0f926132d0659e83a26540ce996b09fe4257"
+    ],
+    "upstream_version": "mahjong==2.0.0",
+    "rulebook_certification": false
+  },
+  "unit_catalog_ref": {
+    "id": "omi.riichi.units",
+    "revision": "1"
+  },
+  "reasons": [
+    {
+      "id": "omi.riichi.fu_reason.base",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.closed_ron",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.seven_pairs",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.pinfu_tsumo",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.edge_wait",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.closed_wait",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.valued_pair",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.double_wind_pair",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.pair_wait",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.self_draw",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.open_no_fu_minimum",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.concealed_simple_triplet",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.open_simple_triplet",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.concealed_terminal_honor_triplet",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.open_terminal_honor_triplet",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.concealed_simple_kan",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.open_simple_kan",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.concealed_terminal_honor_kan",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    },
+    {
+      "id": "omi.riichi.fu_reason.open_terminal_honor_kan",
+      "scope": "Riichi fu reason, not an award or a complete derivation."
+    }
+  ],
+  "definitions": [
+    {
+      "id": "omi.riichi.fu_definition.base",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.base",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 20,
+      "subject_scope": "context",
+      "description": "The ordinary additive hand base before closed-ron and other components.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.closed_ron",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.closed_ron",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 10,
+      "subject_scope": "context",
+      "description": "An ordinary closed-hand ron adds ten to the ordinary base.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.seven_pairs",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.seven_pairs",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 25,
+      "subject_scope": "interpretation",
+      "description": "Seven distinct pairs take a fixed twenty-five, without ordinary additions or rounding.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.pinfu_tsumo",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.pinfu_tsumo",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 20,
+      "subject_scope": "interpretation",
+      "description": "The declared pinfu self-draw policy fixes twenty fu without the ordinary self-draw addition.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.edge_wait",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.edge_wait",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 2,
+      "subject_scope": "winning_group",
+      "description": "A winning sequence is completed on its eligible edge wait.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.closed_wait",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.closed_wait",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 2,
+      "subject_scope": "winning_group",
+      "description": "The winning tile fills the middle rank of its winning sequence.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.valued_pair",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.valued_pair",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 2,
+      "subject_scope": "pair_group",
+      "description": "The pair is a dragon or one applicable seat/round wind.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.double_wind_pair",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.double_wind_pair",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": {
+        "parameter": "double_wind_pair_fu",
+        "allowed": [
+          2,
+          4
+        ]
+      },
+      "subject_scope": "pair_group",
+      "description": "The pair is simultaneously the player wind and round wind; its amount follows double_wind_pair_fu.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.pair_wait",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.pair_wait",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 2,
+      "subject_scope": "winning_group",
+      "description": "The winning tile completes the selected pair.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.self_draw",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.self_draw",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 2,
+      "subject_scope": "context",
+      "description": "An ordinary non-pinfu self-draw adds two under the supported policy.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.open_no_fu_minimum",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.open_no_fu_minimum",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": {
+        "parameter": "open_no_fu_adjustment",
+        "allowed": [
+          2,
+          10
+        ]
+      },
+      "subject_scope": "interpretation",
+      "description": "An open no-other-fu hand receives the declared adjustment before the ordinary rounding step.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.concealed_simple_triplet",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.concealed_simple_triplet",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 4,
+      "subject_scope": "meld_group",
+      "description": "A concealed triplet of a suited rank two through eight; a triplet completed by ron is open for this component.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.open_simple_triplet",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.open_simple_triplet",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 2,
+      "subject_scope": "meld_group",
+      "description": "An open triplet of a suited rank two through eight, including one completed by ron for fu.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.concealed_terminal_honor_triplet",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.concealed_terminal_honor_triplet",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 8,
+      "subject_scope": "meld_group",
+      "description": "A concealed triplet of a terminal or honor.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.open_terminal_honor_triplet",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.open_terminal_honor_triplet",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 4,
+      "subject_scope": "meld_group",
+      "description": "An open triplet of a terminal or honor, including one completed by ron for fu.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.concealed_simple_kan",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.concealed_simple_kan",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 16,
+      "subject_scope": "meld_group",
+      "description": "A concealed kan of a suited rank two through eight.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.open_simple_kan",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.open_simple_kan",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 8,
+      "subject_scope": "meld_group",
+      "description": "An open or added kan of a suited rank two through eight.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.concealed_terminal_honor_kan",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.concealed_terminal_honor_kan",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 32,
+      "subject_scope": "meld_group",
+      "description": "A concealed kan of a terminal or honor.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    },
+    {
+      "id": "omi.riichi.fu_definition.open_terminal_honor_kan",
+      "revision": "1",
+      "reason_id": "omi.riichi.fu_reason.open_terminal_honor_kan",
+      "module_ref": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1"
+      },
+      "unit": "omi.unit.riichi.fu",
+      "amount": 16,
+      "subject_scope": "meld_group",
+      "description": "An open or added kan of a terminal or honor.",
+      "evidence_required": "A captured selected interpretation and resolvable group/context; no reverse inference from final fu."
+    }
+  ],
+  "native_bindings": [
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "base",
+      "relation": "context_dependent",
+      "candidate_definition_refs": [
+        {
+          "id": "omi.riichi.fu_definition.base",
+          "revision": "1"
+        },
+        {
+          "id": "omi.riichi.fu_definition.closed_ron",
+          "revision": "1"
+        },
+        {
+          "id": "omi.riichi.fu_definition.seven_pairs",
+          "revision": "1"
+        },
+        {
+          "id": "omi.riichi.fu_definition.pinfu_tsumo",
+          "revision": "1"
+        }
+      ],
+      "subject_inference": "not_provided",
+      "note": "Native base may be 20, 25 or combined 30. Only the captured winning context can distinguish additive base, closed-ron addition and fixed cases."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "penchan",
+      "reason_id": "omi.riichi.fu_reason.edge_wait",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.edge_wait",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "kanchan",
+      "reason_id": "omi.riichi.fu_reason.closed_wait",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.closed_wait",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "valued_pair",
+      "reason_id": "omi.riichi.fu_reason.valued_pair",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.valued_pair",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "double_valued_pair",
+      "reason_id": "omi.riichi.fu_reason.double_wind_pair",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.double_wind_pair",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "pair_wait",
+      "reason_id": "omi.riichi.fu_reason.pair_wait",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.pair_wait",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "tsumo",
+      "reason_id": "omi.riichi.fu_reason.self_draw",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.self_draw",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "hand_without_fu",
+      "reason_id": "omi.riichi.fu_reason.open_no_fu_minimum",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.open_no_fu_minimum",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "closed_pon",
+      "reason_id": "omi.riichi.fu_reason.concealed_simple_triplet",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.concealed_simple_triplet",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "open_pon",
+      "reason_id": "omi.riichi.fu_reason.open_simple_triplet",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.open_simple_triplet",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "closed_terminal_pon",
+      "reason_id": "omi.riichi.fu_reason.concealed_terminal_honor_triplet",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.concealed_terminal_honor_triplet",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "open_terminal_pon",
+      "reason_id": "omi.riichi.fu_reason.open_terminal_honor_triplet",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.open_terminal_honor_triplet",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "closed_kan",
+      "reason_id": "omi.riichi.fu_reason.concealed_simple_kan",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.concealed_simple_kan",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "open_kan",
+      "reason_id": "omi.riichi.fu_reason.open_simple_kan",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.open_simple_kan",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "closed_terminal_kan",
+      "reason_id": "omi.riichi.fu_reason.concealed_terminal_honor_kan",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.concealed_terminal_honor_kan",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    },
+    {
+      "provider": {
+        "id": "mahjong-python",
+        "version": "2.0.0"
+      },
+      "native_reason": "open_terminal_kan",
+      "reason_id": "omi.riichi.fu_reason.open_terminal_honor_kan",
+      "definition_ref": {
+        "id": "omi.riichi.fu_definition.open_terminal_honor_kan",
+        "revision": "1"
+      },
+      "relation": "module_definition",
+      "subject_inference": "not_provided",
+      "note": "Native reason and amount can be retained; group/context attribution requires captured evaluation evidence."
+    }
+  ]
+}

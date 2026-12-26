@@ -1,0 +1,995 @@
+{
+  "id": "omi.riichi.labels",
+  "revision": "1",
+  "status": "experimental",
+  "purpose": "Presentation labels; neither labels nor aliases resolve executable identity.",
+  "provenance": {
+    "publisher": "OMI project",
+    "method": "Original semantic descriptions and translations, with factual pinned-provider metadata.",
+    "sources": [
+      "https://github.com/MahjongRepository/mahjong/tree/27ee0f926132d0659e83a26540ce996b09fe4257"
+    ],
+    "upstream_version": "mahjong==2.0.0",
+    "rulebook_certification": false
+  },
+  "semantic_catalog_ref": {
+    "id": "omi.riichi.awards",
+    "revision": "1"
+  },
+  "fallback": "en",
+  "entries": [
+    {
+      "concept_id": "omi.riichi.award.menzen_tsumo",
+      "labels": {
+        "zh-Hans": "门前清自摸和",
+        "ja": "門前清自摸和",
+        "en": "Closed-hand self-draw"
+      },
+      "aliases": {
+        "en": [
+          "Menzen Tsumo"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.riichi",
+      "labels": {
+        "zh-Hans": "立直",
+        "ja": "立直",
+        "en": "Riichi"
+      },
+      "aliases": {
+        "en": []
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.open_riichi",
+      "labels": {
+        "zh-Hans": "开立直",
+        "ja": "オープン立直",
+        "en": "Open riichi"
+      },
+      "aliases": {
+        "en": [
+          "Open Riichi"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.ippatsu",
+      "labels": {
+        "zh-Hans": "一发",
+        "ja": "一発",
+        "en": "One-shot win"
+      },
+      "aliases": {
+        "en": [
+          "Ippatsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chankan",
+      "labels": {
+        "zh-Hans": "抢杠",
+        "ja": "槍槓",
+        "en": "Robbing a kan"
+      },
+      "aliases": {
+        "en": [
+          "Chankan"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.rinshan",
+      "labels": {
+        "zh-Hans": "岭上开花",
+        "ja": "嶺上開花",
+        "en": "Replacement-draw win"
+      },
+      "aliases": {
+        "en": [
+          "Rinshan Kaihou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.haitei",
+      "labels": {
+        "zh-Hans": "海底捞月",
+        "ja": "海底摸月",
+        "en": "Last live-wall self-draw"
+      },
+      "aliases": {
+        "en": [
+          "Haitei Raoyue"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.houtei",
+      "labels": {
+        "zh-Hans": "河底捞鱼",
+        "ja": "河底撈魚",
+        "en": "Last-discard win"
+      },
+      "aliases": {
+        "en": [
+          "Houtei Raoyui"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.double_riichi",
+      "labels": {
+        "zh-Hans": "两立直",
+        "ja": "ダブル立直",
+        "en": "Double riichi"
+      },
+      "aliases": {
+        "en": [
+          "Double Riichi"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.double_open_riichi",
+      "labels": {
+        "zh-Hans": "两开立直",
+        "ja": "ダブルオープン立直",
+        "en": "Double open riichi"
+      },
+      "aliases": {
+        "en": [
+          "Double Open Riichi"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.nagashi_mangan",
+      "labels": {
+        "zh-Hans": "流局满贯",
+        "ja": "流し満貫",
+        "en": "Discard-only mangan"
+      },
+      "aliases": {
+        "en": [
+          "Nagashi Mangan"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.renhou",
+      "labels": {
+        "zh-Hans": "人和",
+        "ja": "人和",
+        "en": "First-turn ron"
+      },
+      "aliases": {
+        "en": [
+          "Renhou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.pinfu",
+      "labels": {
+        "zh-Hans": "平和",
+        "ja": "平和",
+        "en": "Pinfu"
+      },
+      "aliases": {
+        "en": []
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.tanyao",
+      "labels": {
+        "zh-Hans": "断幺九",
+        "ja": "断么九",
+        "en": "All simples"
+      },
+      "aliases": {
+        "en": [
+          "Tanyao"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.iipeikou",
+      "labels": {
+        "zh-Hans": "一杯口",
+        "ja": "一盃口",
+        "en": "One repeated sequence"
+      },
+      "aliases": {
+        "en": [
+          "Iipeiko"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.white_dragon",
+      "labels": {
+        "zh-Hans": "役牌·白",
+        "ja": "役牌・白",
+        "en": "White-dragon triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (haku)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.green_dragon",
+      "labels": {
+        "zh-Hans": "役牌·发",
+        "ja": "役牌・發",
+        "en": "Green-dragon triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (hatsu)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.red_dragon",
+      "labels": {
+        "zh-Hans": "役牌·中",
+        "ja": "役牌・中",
+        "en": "Red-dragon triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (chun)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.seat_wind_east",
+      "labels": {
+        "zh-Hans": "役牌·自风东",
+        "ja": "役牌・自風東",
+        "en": "East seat-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (seat wind east)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.seat_wind_south",
+      "labels": {
+        "zh-Hans": "役牌·自风南",
+        "ja": "役牌・自風南",
+        "en": "South seat-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (seat wind south)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.seat_wind_west",
+      "labels": {
+        "zh-Hans": "役牌·自风西",
+        "ja": "役牌・自風西",
+        "en": "West seat-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (seat wind west)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.seat_wind_north",
+      "labels": {
+        "zh-Hans": "役牌·自风北",
+        "ja": "役牌・自風北",
+        "en": "North seat-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (seat wind north)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.round_wind_east",
+      "labels": {
+        "zh-Hans": "役牌·场风东",
+        "ja": "役牌・場風東",
+        "en": "East round-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (round wind east)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.round_wind_south",
+      "labels": {
+        "zh-Hans": "役牌·场风南",
+        "ja": "役牌・場風南",
+        "en": "South round-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (round wind south)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.round_wind_west",
+      "labels": {
+        "zh-Hans": "役牌·场风西",
+        "ja": "役牌・場風西",
+        "en": "West round-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (round wind west)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.round_wind_north",
+      "labels": {
+        "zh-Hans": "役牌·场风北",
+        "ja": "役牌・場風北",
+        "en": "North round-wind triplet"
+      },
+      "aliases": {
+        "en": [
+          "Yakuhai (round wind north)"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.sanshoku_doujun",
+      "labels": {
+        "zh-Hans": "三色同顺",
+        "ja": "三色同順",
+        "en": "Same sequence in three suits"
+      },
+      "aliases": {
+        "en": [
+          "Sanshoku Doujun"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.ittsu",
+      "labels": {
+        "zh-Hans": "一气通贯",
+        "ja": "一気通貫",
+        "en": "Full straight"
+      },
+      "aliases": {
+        "en": [
+          "Ittsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chanta",
+      "labels": {
+        "zh-Hans": "混全带幺九",
+        "ja": "混全帯么九",
+        "en": "Outside hand"
+      },
+      "aliases": {
+        "en": [
+          "Chantai"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.honroutou",
+      "labels": {
+        "zh-Hans": "混老头",
+        "ja": "混老頭",
+        "en": "All terminals and honors"
+      },
+      "aliases": {
+        "en": [
+          "Honroutou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.toitoi",
+      "labels": {
+        "zh-Hans": "对对和",
+        "ja": "対々和",
+        "en": "All triplets"
+      },
+      "aliases": {
+        "en": [
+          "Toitoi"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.sanankou",
+      "labels": {
+        "zh-Hans": "三暗刻",
+        "ja": "三暗刻",
+        "en": "Three concealed triplets"
+      },
+      "aliases": {
+        "en": [
+          "San Ankou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.sankantsu",
+      "labels": {
+        "zh-Hans": "三杠子",
+        "ja": "三槓子",
+        "en": "Three kans"
+      },
+      "aliases": {
+        "en": [
+          "San Kantsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.sanshoku_doukou",
+      "labels": {
+        "zh-Hans": "三色同刻",
+        "ja": "三色同刻",
+        "en": "Same triplet in three suits"
+      },
+      "aliases": {
+        "en": [
+          "Sanshoku Doukou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chiitoitsu",
+      "labels": {
+        "zh-Hans": "七对子",
+        "ja": "七対子",
+        "en": "Seven distinct pairs"
+      },
+      "aliases": {
+        "en": [
+          "Chiitoitsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.shousangen",
+      "labels": {
+        "zh-Hans": "小三元",
+        "ja": "小三元",
+        "en": "Two dragon triplets and dragon pair"
+      },
+      "aliases": {
+        "en": [
+          "Shou Sangen"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.honitsu",
+      "labels": {
+        "zh-Hans": "混一色",
+        "ja": "混一色",
+        "en": "One suit with honors"
+      },
+      "aliases": {
+        "en": [
+          "Honitsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.junchan",
+      "labels": {
+        "zh-Hans": "纯全带幺九",
+        "ja": "純全帯么九",
+        "en": "Pure outside hand"
+      },
+      "aliases": {
+        "en": [
+          "Junchan"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.ryanpeikou",
+      "labels": {
+        "zh-Hans": "二杯口",
+        "ja": "二盃口",
+        "en": "Two repeated sequences"
+      },
+      "aliases": {
+        "en": [
+          "Ryanpeikou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chinitsu",
+      "labels": {
+        "zh-Hans": "清一色",
+        "ja": "清一色",
+        "en": "One suit without honors"
+      },
+      "aliases": {
+        "en": [
+          "Chinitsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.kokushi_musou",
+      "labels": {
+        "zh-Hans": "国士无双",
+        "ja": "国士無双",
+        "en": "Thirteen orphans"
+      },
+      "aliases": {
+        "en": [
+          "Kokushi Musou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chuuren_poutou",
+      "labels": {
+        "zh-Hans": "九莲宝灯",
+        "ja": "九蓮宝燈",
+        "en": "Nine gates"
+      },
+      "aliases": {
+        "en": [
+          "Chuuren Poutou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.suuankou",
+      "labels": {
+        "zh-Hans": "四暗刻",
+        "ja": "四暗刻",
+        "en": "Four concealed triplets"
+      },
+      "aliases": {
+        "en": [
+          "Suu Ankou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.daisangen",
+      "labels": {
+        "zh-Hans": "大三元",
+        "ja": "大三元",
+        "en": "Three dragon triplets"
+      },
+      "aliases": {
+        "en": [
+          "Daisangen"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.shousuushii",
+      "labels": {
+        "zh-Hans": "小四喜",
+        "ja": "小四喜",
+        "en": "Three wind triplets and wind pair"
+      },
+      "aliases": {
+        "en": [
+          "Shousuushii"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.ryuuiisou",
+      "labels": {
+        "zh-Hans": "绿一色",
+        "ja": "緑一色",
+        "en": "All green tiles"
+      },
+      "aliases": {
+        "en": [
+          "Ryuuiisou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.suukantsu",
+      "labels": {
+        "zh-Hans": "四杠子",
+        "ja": "四槓子",
+        "en": "Four kans"
+      },
+      "aliases": {
+        "en": [
+          "Suu Kantsu"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.tsuuiisou",
+      "labels": {
+        "zh-Hans": "字一色",
+        "ja": "字一色",
+        "en": "All honors"
+      },
+      "aliases": {
+        "en": [
+          "Tsuu Iisou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chinroutou",
+      "labels": {
+        "zh-Hans": "清老头",
+        "ja": "清老頭",
+        "en": "All suited terminals"
+      },
+      "aliases": {
+        "en": [
+          "Chinroutou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.daisharin",
+      "labels": {
+        "zh-Hans": "大车轮",
+        "ja": "大車輪",
+        "en": "Wheel of circles"
+      },
+      "aliases": {
+        "en": [
+          "Daisharin"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.daichisei",
+      "labels": {
+        "zh-Hans": "大七星",
+        "ja": "大七星",
+        "en": "Seven honor pairs"
+      },
+      "aliases": {
+        "en": [
+          "Daichisei"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.daisuushii",
+      "labels": {
+        "zh-Hans": "大四喜",
+        "ja": "大四喜",
+        "en": "Four wind triplets"
+      },
+      "aliases": {
+        "en": [
+          "Dai Suushii"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.kokushi_thirteen_wait",
+      "labels": {
+        "zh-Hans": "国士无双十三面",
+        "ja": "国士無双十三面待ち",
+        "en": "Thirteen-sided thirteen orphans"
+      },
+      "aliases": {
+        "en": [
+          "Kokushi Musou Juusanmen Matchi"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.suuankou_tanki",
+      "labels": {
+        "zh-Hans": "四暗刻单骑",
+        "ja": "四暗刻単騎",
+        "en": "Four concealed triplets with pair wait"
+      },
+      "aliases": {
+        "en": [
+          "Suu Ankou Tanki"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.pure_chuuren_poutou",
+      "labels": {
+        "zh-Hans": "纯正九莲宝灯",
+        "ja": "純正九蓮宝燈",
+        "en": "Pure nine gates"
+      },
+      "aliases": {
+        "en": [
+          "Daburu Chuuren Poutou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.tenhou",
+      "labels": {
+        "zh-Hans": "天和",
+        "ja": "天和",
+        "en": "Dealer initial self-draw"
+      },
+      "aliases": {
+        "en": [
+          "Tenhou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.chiihou",
+      "labels": {
+        "zh-Hans": "地和",
+        "ja": "地和",
+        "en": "Non-dealer initial self-draw"
+      },
+      "aliases": {
+        "en": [
+          "Chiihou"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.sashikomi",
+      "labels": {
+        "zh-Hans": "差入",
+        "ja": "差し込み",
+        "en": "Open-riichi intentional deal-in"
+      },
+      "aliases": {
+        "en": [
+          "Sashikomi"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.paarenchan",
+      "labels": {
+        "zh-Hans": "八连庄",
+        "ja": "八連荘",
+        "en": "Consecutive-dealer-win award"
+      },
+      "aliases": {
+        "en": [
+          "Paarenchan"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.dora",
+      "labels": {
+        "zh-Hans": "宝牌",
+        "ja": "ドラ",
+        "en": "Exposed-indicator bonus"
+      },
+      "aliases": {
+        "en": [
+          "Dora"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.aka_dora",
+      "labels": {
+        "zh-Hans": "赤宝牌",
+        "ja": "赤ドラ",
+        "en": "Red-five bonus"
+      },
+      "aliases": {
+        "en": [
+          "Aka Dora"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.award.ura_dora",
+      "labels": {
+        "zh-Hans": "里宝牌",
+        "ja": "裏ドラ",
+        "en": "Hidden-indicator bonus"
+      },
+      "aliases": {
+        "en": [
+          "Ura Dora"
+        ]
+      }
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.base",
+      "labels": {
+        "zh-Hans": "副底",
+        "ja": "副底",
+        "en": "Base minipoints"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.closed_ron",
+      "labels": {
+        "zh-Hans": "门前荣和加符",
+        "ja": "門前加符",
+        "en": "Closed-hand ron addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.seven_pairs",
+      "labels": {
+        "zh-Hans": "七对子固定符",
+        "ja": "七対子固定符",
+        "en": "Fixed seven-pairs fu"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.pinfu_tsumo",
+      "labels": {
+        "zh-Hans": "平和自摸固定符",
+        "ja": "平和ツモ固定符",
+        "en": "Fixed pinfu self-draw fu"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.edge_wait",
+      "labels": {
+        "zh-Hans": "边张加符",
+        "ja": "辺張加符",
+        "en": "Edge-wait addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.closed_wait",
+      "labels": {
+        "zh-Hans": "嵌张加符",
+        "ja": "嵌張加符",
+        "en": "Inside-wait addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.valued_pair",
+      "labels": {
+        "zh-Hans": "役牌雀头加符",
+        "ja": "役牌雀頭加符",
+        "en": "Single-valued pair addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.double_wind_pair",
+      "labels": {
+        "zh-Hans": "连风雀头加符",
+        "ja": "連風牌雀頭加符",
+        "en": "Double-wind pair addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.pair_wait",
+      "labels": {
+        "zh-Hans": "单骑加符",
+        "ja": "単騎加符",
+        "en": "Pair-wait addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.self_draw",
+      "labels": {
+        "zh-Hans": "自摸加符",
+        "ja": "ツモ加符",
+        "en": "Self-draw addition"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.open_no_fu_minimum",
+      "labels": {
+        "zh-Hans": "副露最低符调整",
+        "ja": "喰い平和最低符調整",
+        "en": "Open-hand minimum adjustment"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.concealed_simple_triplet",
+      "labels": {
+        "zh-Hans": "中张暗刻",
+        "ja": "中張牌暗刻",
+        "en": "Concealed simple triplet"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.open_simple_triplet",
+      "labels": {
+        "zh-Hans": "中张明刻",
+        "ja": "中張牌明刻",
+        "en": "Open simple triplet"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.concealed_terminal_honor_triplet",
+      "labels": {
+        "zh-Hans": "幺九暗刻",
+        "ja": "么九牌暗刻",
+        "en": "Concealed terminal-or-honor triplet"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.open_terminal_honor_triplet",
+      "labels": {
+        "zh-Hans": "幺九明刻",
+        "ja": "么九牌明刻",
+        "en": "Open terminal-or-honor triplet"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.concealed_simple_kan",
+      "labels": {
+        "zh-Hans": "中张暗杠",
+        "ja": "中張牌暗槓",
+        "en": "Concealed simple kan"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.open_simple_kan",
+      "labels": {
+        "zh-Hans": "中张明杠",
+        "ja": "中張牌明槓",
+        "en": "Open simple kan"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.concealed_terminal_honor_kan",
+      "labels": {
+        "zh-Hans": "幺九暗杠",
+        "ja": "么九牌暗槓",
+        "en": "Concealed terminal-or-honor kan"
+      },
+      "aliases": {}
+    },
+    {
+      "concept_id": "omi.riichi.fu_reason.open_terminal_honor_kan",
+      "labels": {
+        "zh-Hans": "幺九明杠",
+        "ja": "么九牌明槓",
+        "en": "Open terminal-or-honor kan"
+      },
+      "aliases": {}
+    }
+  ]
+}

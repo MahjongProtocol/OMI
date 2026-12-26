@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:learning-outcome:experimental-v1",
+  "title": "Optional outcome evidence, stored as an analysis",
+  "type": "object",
+  "required": ["type", "event_ref", "basis", "policy_ref", "measures"],
+  "additionalProperties": false,
+  "properties": {
+    "type": {"const": "learning.outcome.experimental.v1"},
+    "event_ref": {"type": "string", "minLength": 1},
+    "basis": {"enum": ["source", "simulation", "recomputed"]},
+    "policy_ref": {
+      "type": "object", "required": ["id", "revision"], "additionalProperties": false,
+      "properties": {"id": {"type": "string", "minLength": 1}, "revision": {"type": "string", "minLength": 1}}
+    },
+    "measures": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"enum": ["final_scores", "rank", "score_pt", "placement_pt", "net_chips", "chip_pt", "total_pt"]},
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "object", "required": ["state"], "additionalProperties": false,
+            "properties": {"state": {"enum": ["missing", "hidden", "not_applicable"]}}
+          },
+          {
+            "type": "object", "required": ["state", "value"], "additionalProperties": false,
+            "properties": {
+              "state": {"const": "known"},
+              "value": {
+                "type": "object", "required": ["scale", "amounts"], "additionalProperties": false,
+                "properties": {
+                  "scale": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+                  "amounts": {
+                    "type": "array", "minItems": 3, "maxItems": 4,
+                    "items": {"type": "integer", "minimum": -9007199254740991, "maximum": 9007199254740991}
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

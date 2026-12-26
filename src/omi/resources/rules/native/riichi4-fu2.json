@@ -1,0 +1,55 @@
+{
+  "id": "omi.riichi4.fu2",
+  "revision": "1",
+  "family": "riichi",
+  "players": 4,
+  "tile_inventory_ref": {
+    "id": "omi.tiles.riichi136.red3",
+    "revision": "1"
+  },
+  "modules": {
+    "record": {
+      "id": "omi.riichi.record",
+      "revision": "1",
+      "parameters": {
+        "chi_allowed": true,
+        "nuki": "none",
+        "riichi_deposit": 1000,
+        "closed_kan_visibility": "kind-only"
+      }
+    },
+    "hand_value": {
+      "id": "omi.riichi.hand-value",
+      "revision": "1",
+      "parameters": {
+        "open_tanyao": true,
+        "aka_dora": true,
+        "double_yakuman": true,
+        "kazoe_limit": "yakuman",
+        "kiriage": false,
+        "double_wind_pair_fu": 2,
+        "open_no_fu_adjustment": 2,
+        "seven_pairs_fu": 25,
+        "pinfu_tsumo_fu": 20,
+        "fu_rounding": 10,
+        "yakuman_cap": 6,
+        "selection": "highest_base_points"
+      }
+    },
+    "settlement": {
+      "id": "omi.riichi.payments4",
+      "revision": "1",
+      "parameters": {
+        "honba_ron": 300,
+        "honba_tsumo_per_payer": 100,
+        "riichi_deposit": 1000,
+        "rounding": 100
+      }
+    }
+  },
+  "provenance": {
+    "kind": "OMI integration profile",
+    "source_notes": "Self-owned finite integration semantics; not a certified rulebook.",
+    "semantic_contract": "0.2.0-draft.1"
+  }
+}

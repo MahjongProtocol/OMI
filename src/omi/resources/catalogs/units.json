@@ -1,0 +1,58 @@
+{
+  "id": "omi.riichi.units",
+  "revision": "1",
+  "status": "experimental",
+  "purpose": "Counting conventions, kept distinct from display labels and native numeric sentinels.",
+  "provenance": {
+    "publisher": "OMI project",
+    "method": "Original semantic descriptions and translations, with factual pinned-provider metadata.",
+    "sources": [
+      "https://github.com/MahjongRepository/mahjong/tree/27ee0f926132d0659e83a26540ce996b09fe4257"
+    ],
+    "upstream_version": "mahjong==2.0.0",
+    "rulebook_certification": false
+  },
+  "units": [
+    {
+      "id": "omi.unit.riichi.han",
+      "quantity": "ordinary_hand_doubles",
+      "stage": "qualifying_yaku_and_bonus_before_limits",
+      "counting": {
+        "includes_yaku": true,
+        "includes_bonus": true,
+        "excludes_bazoro": true,
+        "excludes_actual_yakuman": true
+      },
+      "description": "Ordinary awarded han including qualifying yaku and bonus contributions; the fixed two formula doubles are excluded."
+    },
+    {
+      "id": "omi.unit.riichi.fu",
+      "quantity": "hand_minipoints",
+      "stage": "fu_evaluation_before_base_points",
+      "counting": {
+        "rounding_and_fixed_cases": "Defined by the exact hand-value module; applicable-but-missing differs from not applicable."
+      },
+      "description": "Riichi hand minipoints, with explicit component, special-case and rounding stage when trace evidence is available."
+    },
+    {
+      "id": "omi.unit.riichi.yakuman",
+      "quantity": "actual_yakuman_multipliers",
+      "stage": "recognized_actual_yakuman_before_cap",
+      "counting": {
+        "ordinary_han_equivalence": false,
+        "native_thirteen_han_representation": "Provider evidence only; not thirteen ordinary han."
+      },
+      "description": "Multiples of one actual yakuman under the rule-specific double, stacking and cap policies."
+    },
+    {
+      "id": "omi.unit.game.point",
+      "quantity": "game_points",
+      "stage": "base_points_or_declared_settlement",
+      "counting": {
+        "competition_ranking_points": false,
+        "rounding": "Defined by the operation-specific module; the enclosing field distinguishes base and payment stages."
+      },
+      "description": "Game points with a declared calculation stage; not competition PT or reward."
+    }
+  ]
+}

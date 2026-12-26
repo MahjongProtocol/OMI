@@ -1,0 +1,503 @@
+{
+  "type": "hand_value_result",
+  "format_version": "0.2.0-draft.1",
+  "status": "success",
+  "profile_ref": {
+    "id": "omi.riichi4.fu2",
+    "revision": "1"
+  },
+  "provider": {
+    "id": "mahjong-python",
+    "version": "2.0.0",
+    "adapter_id": "omi.riichi.scoped-adapter",
+    "adapter_revision": "1"
+  },
+  "module_refs": {
+    "hand_value": {
+      "id": "omi.riichi.hand-value",
+      "revision": "1"
+    },
+    "settlement": {
+      "id": "omi.riichi.payments4",
+      "revision": "1"
+    }
+  },
+  "units_ref": {
+    "id": "omi.riichi.units",
+    "revision": "1"
+  },
+  "awards": [
+    {
+      "concept_id": "omi.riichi.award.riichi",
+      "definition_ref": {
+        "id": "omi.riichi.definition.riichi",
+        "revision": "1"
+      },
+      "role": "yaku",
+      "amount": 1,
+      "unit": "omi.unit.riichi.han",
+      "native": {
+        "provider_id": "mahjong-python",
+        "provider_version": "2.0.0",
+        "binding_revision": "1",
+        "id": 1,
+        "name": "Riichi",
+        "amount": 1,
+        "unit": "mahjong-python.native-han-encoding"
+      }
+    }
+  ],
+  "totals": {
+    "han": {
+      "state": "known",
+      "value": 1
+    },
+    "fu": {
+      "state": "known",
+      "value": 40
+    },
+    "yakuman": {
+      "state": "known",
+      "value": 0
+    },
+    "base_points": {
+      "state": "known",
+      "value": 320
+    }
+  },
+  "fu_trace": {
+    "algorithm_ref": {
+      "id": "omi.riichi.fu.additive",
+      "revision": "1"
+    },
+    "module_ref": {
+      "id": "omi.riichi.hand-value",
+      "revision": "1"
+    },
+    "unit": "omi.unit.riichi.fu",
+    "unit_catalog_ref": {
+      "id": "omi.riichi.units",
+      "revision": "1"
+    },
+    "parameters": {
+      "open_tanyao": true,
+      "aka_dora": true,
+      "double_yakuman": true,
+      "kazoe_limit": "yakuman",
+      "kiriage": false,
+      "double_wind_pair_fu": 2,
+      "open_no_fu_adjustment": 2,
+      "seven_pairs_fu": 25,
+      "pinfu_tsumo_fu": 20,
+      "fu_rounding": 10,
+      "yakuman_cap": 6,
+      "selection": "highest_base_points"
+    },
+    "components": [
+      {
+        "reason_id": "omi.riichi.fu_reason.double_wind_pair",
+        "definition_ref": {
+          "id": "omi.riichi.fu_definition.double_wind_pair",
+          "revision": "1"
+        },
+        "amount": 2,
+        "unit": "omi.unit.riichi.fu",
+        "subject_refs": [
+          "candidate/0/interpretation/group/4"
+        ],
+        "context_refs": [
+          "candidate/0/context"
+        ]
+      },
+      {
+        "reason_id": "omi.riichi.fu_reason.concealed_simple_triplet",
+        "definition_ref": {
+          "id": "omi.riichi.fu_definition.concealed_simple_triplet",
+          "revision": "1"
+        },
+        "amount": 4,
+        "unit": "omi.unit.riichi.fu",
+        "subject_refs": [
+          "candidate/0/interpretation/group/0"
+        ],
+        "context_refs": [
+          "candidate/0/context"
+        ]
+      },
+      {
+        "reason_id": "omi.riichi.fu_reason.concealed_simple_triplet",
+        "definition_ref": {
+          "id": "omi.riichi.fu_definition.concealed_simple_triplet",
+          "revision": "1"
+        },
+        "amount": 4,
+        "unit": "omi.unit.riichi.fu",
+        "subject_refs": [
+          "candidate/0/interpretation/group/1"
+        ],
+        "context_refs": [
+          "candidate/0/context"
+        ]
+      },
+      {
+        "reason_id": "omi.riichi.fu_reason.base",
+        "definition_ref": {
+          "id": "omi.riichi.fu_definition.base",
+          "revision": "1"
+        },
+        "amount": 20,
+        "unit": "omi.unit.riichi.fu",
+        "subject_refs": [
+          "candidate/0/context"
+        ],
+        "context_refs": [
+          "candidate/0/context"
+        ]
+      },
+      {
+        "reason_id": "omi.riichi.fu_reason.closed_ron",
+        "definition_ref": {
+          "id": "omi.riichi.fu_definition.closed_ron",
+          "revision": "1"
+        },
+        "amount": 10,
+        "unit": "omi.unit.riichi.fu",
+        "subject_refs": [
+          "candidate/0/context"
+        ],
+        "context_refs": [
+          "candidate/0/context"
+        ]
+      }
+    ],
+    "special_cases": [],
+    "used_for_payment": true,
+    "interpretation": {
+      "id": "candidate/0/interpretation",
+      "kind": "four_groups_and_pair",
+      "capture": "native_fu_call",
+      "groups": [
+        {
+          "id": "candidate/0/interpretation/group/0",
+          "tiles_34": [
+            1,
+            1,
+            1
+          ],
+          "kind": "triplet",
+          "opened": false,
+          "meld_ref": null,
+          "opened_for_fu": false
+        },
+        {
+          "id": "candidate/0/interpretation/group/1",
+          "tiles_34": [
+            12,
+            12,
+            12
+          ],
+          "kind": "triplet",
+          "opened": false,
+          "meld_ref": null,
+          "opened_for_fu": false
+        },
+        {
+          "id": "candidate/0/interpretation/group/2",
+          "tiles_34": [
+            18,
+            19,
+            20
+          ],
+          "kind": "sequence",
+          "opened": false,
+          "meld_ref": null,
+          "opened_for_fu": false
+        },
+        {
+          "id": "candidate/0/interpretation/group/3",
+          "tiles_34": [
+            22,
+            23,
+            24
+          ],
+          "kind": "sequence",
+          "opened": false,
+          "meld_ref": null,
+          "opened_for_fu": false
+        },
+        {
+          "id": "candidate/0/interpretation/group/4",
+          "tiles_34": [
+            27,
+            27
+          ],
+          "kind": "pair",
+          "opened": false,
+          "meld_ref": null,
+          "opened_for_fu": false
+        }
+      ],
+      "winning_group": {
+        "tiles_34": [
+          22,
+          23,
+          24
+        ],
+        "representative_group_ref": "candidate/0/interpretation/group/3",
+        "equivalent_group_refs": [
+          "candidate/0/interpretation/group/3"
+        ],
+        "attribution": "unique"
+      },
+      "context": {
+        "id": "candidate/0/context",
+        "win_method": "ron",
+        "winning_tile_136": 96,
+        "player_wind_34": 27,
+        "round_wind_34": 27,
+        "valued_tiles_34": [
+          31,
+          32,
+          33,
+          27,
+          27
+        ],
+        "opened": false
+      }
+    },
+    "interpretation_ref": "candidate/0/interpretation",
+    "winning_group": {
+      "tiles_34": [
+        22,
+        23,
+        24
+      ],
+      "representative_group_ref": "candidate/0/interpretation/group/3",
+      "equivalent_group_refs": [
+        "candidate/0/interpretation/group/3"
+      ],
+      "attribution": "unique"
+    },
+    "trace_completeness": "complete",
+    "applicability": "applicable",
+    "subtotal_before_rounding": 40,
+    "subtotal_definition": "sum_of_policy_adjusted_canonical_components",
+    "rounding": {
+      "operation": "ceil_to_multiple",
+      "multiple": 10,
+      "input": 40,
+      "output": 40
+    },
+    "calculated_fu": {
+      "state": "known",
+      "value": 40
+    },
+    "final_fu": {
+      "state": "known",
+      "value": 40
+    }
+  },
+  "payments": {
+    "unit": "omi.unit.game.point",
+    "main": 2000,
+    "additional": 0,
+    "main_bonus": 0,
+    "additional_bonus": 0,
+    "kyoutaku_bonus": 0,
+    "total": 2000
+  },
+  "issues": [],
+  "native_evidence": {
+    "provider": {
+      "id": "mahjong-python",
+      "version": "2.0.0"
+    },
+    "adapter_revision": "1",
+    "evaluation": "per_candidate_adapter_policy",
+    "stock_selection_under_adapter_policy": {
+      "error": null,
+      "han": 1,
+      "fu": 40,
+      "cost": {
+        "main": 2000,
+        "additional": 0,
+        "main_bonus": 0,
+        "additional_bonus": 0,
+        "kyoutaku_bonus": 0,
+        "total": 2000,
+        "yaku_level": ""
+      }
+    },
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "index": 0,
+        "han": 1,
+        "fu": 40,
+        "error": null,
+        "cost": {
+          "main": 2000,
+          "additional": 0,
+          "main_bonus": 0,
+          "additional_bonus": 0,
+          "kyoutaku_bonus": 0,
+          "total": 2000,
+          "yaku_level": ""
+        },
+        "awards": [
+          {
+            "native_id": 1,
+            "name": "Riichi",
+            "han": 1,
+            "is_yakuman": false
+          }
+        ],
+        "fu_details_before_policy": [
+          {
+            "fu": 4,
+            "reason": "double_valued_pair"
+          },
+          {
+            "fu": 4,
+            "reason": "closed_pon"
+          },
+          {
+            "fu": 4,
+            "reason": "closed_pon"
+          },
+          {
+            "fu": 30,
+            "reason": "base"
+          }
+        ],
+        "fu_before_policy": 50,
+        "fu_details_after_policy": [
+          {
+            "fu": 2,
+            "reason": "double_valued_pair"
+          },
+          {
+            "fu": 4,
+            "reason": "closed_pon"
+          },
+          {
+            "fu": 4,
+            "reason": "closed_pon"
+          },
+          {
+            "fu": 30,
+            "reason": "base"
+          }
+        ]
+      }
+    ],
+    "selected_candidate_index": 0,
+    "selection": {
+      "policy": "highest_base_points",
+      "tie_break": "ascending_canonical_groups_winning_group_awards",
+      "co_optimal_candidate_count": 1
+    },
+    "payment_counter_context": {
+      "kind": "neutral_for_hand_value_evaluation",
+      "honba": 0,
+      "riichi_sticks": 0,
+      "source_counter_claim": false
+    }
+  },
+  "profile_evidence": {
+    "requested": {
+      "id": "omi.riichi4.fu2",
+      "revision": "1",
+      "family": "riichi",
+      "players": 4,
+      "tile_inventory_ref": {
+        "id": "omi.tiles.riichi136.red3",
+        "revision": "1"
+      },
+      "modules": {
+        "record": {
+          "id": "omi.riichi.record",
+          "revision": "1",
+          "parameters": {
+            "chi_allowed": true,
+            "nuki": "none",
+            "riichi_deposit": 1000,
+            "closed_kan_visibility": "kind-only"
+          }
+        },
+        "hand_value": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1",
+          "parameters": {
+            "open_tanyao": true,
+            "aka_dora": true,
+            "double_yakuman": true,
+            "kazoe_limit": "yakuman",
+            "kiriage": false,
+            "double_wind_pair_fu": 2,
+            "open_no_fu_adjustment": 2,
+            "seven_pairs_fu": 25,
+            "pinfu_tsumo_fu": 20,
+            "fu_rounding": 10,
+            "yakuman_cap": 6,
+            "selection": "highest_base_points"
+          }
+        },
+        "settlement": {
+          "id": "omi.riichi.payments4",
+          "revision": "1",
+          "parameters": {
+            "honba_ron": 300,
+            "honba_tsumo_per_payer": 100,
+            "riichi_deposit": 1000,
+            "rounding": 100
+          }
+        }
+      },
+      "provenance": {
+        "kind": "OMI integration profile",
+        "source_notes": "Self-owned finite integration semantics; not a certified rulebook.",
+        "semantic_contract": "0.2.0-draft.1"
+      }
+    },
+    "effective": {
+      "family": "riichi",
+      "players": 4,
+      "tile_inventory_ref": {
+        "id": "omi.tiles.riichi136.red3",
+        "revision": "1"
+      },
+      "modules": {
+        "hand_value": {
+          "id": "omi.riichi.hand-value",
+          "revision": "1",
+          "parameters": {
+            "open_tanyao": true,
+            "aka_dora": true,
+            "double_yakuman": true,
+            "kazoe_limit": "yakuman",
+            "kiriage": false,
+            "double_wind_pair_fu": 2,
+            "open_no_fu_adjustment": 2,
+            "seven_pairs_fu": 25,
+            "pinfu_tsumo_fu": 20,
+            "fu_rounding": 10,
+            "yakuman_cap": 6,
+            "selection": "highest_base_points"
+          }
+        },
+        "settlement": {
+          "id": "omi.riichi.payments4",
+          "revision": "1",
+          "parameters": {
+            "honba_ron": 300,
+            "honba_tsumo_per_payer": 100,
+            "riichi_deposit": 1000,
+            "rounding": 100
+          }
+        }
+      }
+    },
+    "substitution": false
+  }
+}

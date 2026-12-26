@@ -1,0 +1,23 @@
+{
+  "id": "riichi4-standard",
+  "version": "0.1.0-draft.1",
+  "family": "riichi",
+  "players": 4,
+  "tile_set": "riichi-136",
+  "scoring": {
+    "has_aka_dora": true,
+    "has_open_tanyao": true,
+    "has_double_yakuman": true,
+    "kazoe_limit": "yakuman",
+    "kiriage": false,
+    "fu_for_open_pinfu": true,
+    "fu_for_pinfu_tsumo": false,
+    "renhou_as_yakuman": false,
+    "has_daisharin": false,
+    "has_daisharin_other_suits": false,
+    "has_sashikomi_yakuman": false,
+    "limit_to_sextuple_yakuman": true,
+    "paarenchan_needs_yaku": true,
+    "has_daichisei": false
+  }
+}

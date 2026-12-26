@@ -1,0 +1,372 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-held",
+  "rules": {
+    "id": "omi.riichi4.reference",
+    "revision": "1",
+    "family": "riichi",
+    "players": 4,
+    "tile_inventory_ref": {
+      "id": "omi.tiles.riichi136.red3",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "omi.riichi.record",
+        "revision": "1",
+        "parameters": {
+          "chi_allowed": true,
+          "nuki": "none",
+          "riichi_deposit": 1000,
+          "closed_kan_visibility": "kind-only"
+        }
+      },
+      "hand_value": {
+        "id": "omi.riichi.hand-value",
+        "revision": "1",
+        "parameters": {
+          "open_tanyao": true,
+          "aka_dora": true,
+          "double_yakuman": true,
+          "kazoe_limit": "yakuman",
+          "kiriage": false,
+          "double_wind_pair_fu": 4,
+          "open_no_fu_adjustment": 2,
+          "seven_pairs_fu": 25,
+          "pinfu_tsumo_fu": 20,
+          "fu_rounding": 10,
+          "yakuman_cap": 6,
+          "selection": "highest_base_points"
+        }
+      },
+      "settlement": {
+        "id": "omi.riichi.payments4",
+        "revision": "1",
+        "parameters": {
+          "honba_ron": 300,
+          "honba_tsumo_per_payer": 100,
+          "riichi_deposit": 1000,
+          "rounding": 100
+        }
+      }
+    },
+    "provenance": {
+      "kind": "OMI integration profile",
+      "source_notes": "Self-owned finite integration semantics; not a certified rulebook.",
+      "semantic_contract": "0.2.0-draft.1"
+    }
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    },
+    {
+      "seat": 3
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "start_game",
+      "data": {}
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "start_hand",
+      "data": {
+        "hand_id": "h1",
+        "round_wind": "E",
+        "hand_number": 1,
+        "honba": 0,
+        "riichi_sticks": 0,
+        "dealer": 0,
+        "scores": [
+          25000,
+          25000,
+          25000,
+          25000
+        ],
+        "dora_indicator": "C",
+        "hands": [
+          [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5mr",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "3s",
+            "4s",
+            "5s",
+            "E"
+          ],
+          [
+            "1p",
+            "1p",
+            "2p",
+            "2p",
+            "3p",
+            "3p",
+            "4p",
+            "4p",
+            "6p",
+            "6p",
+            "7p",
+            "7p",
+            "7m"
+          ],
+          [
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5sr",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "S",
+            "W",
+            "N",
+            "P"
+          ],
+          [
+            "1s",
+            "1m",
+            "2m",
+            "8p",
+            "9p",
+            "4p",
+            "2s",
+            "E",
+            "F",
+            "C",
+            "5m",
+            "6s",
+            "7s"
+          ]
+        ]
+      },
+      "source": {
+        "tile_ids": {
+          "hands": [
+            [
+              "t0",
+              "t1",
+              "t2",
+              "t3",
+              "t4",
+              "t5",
+              "t6",
+              "t7",
+              "t8",
+              "t9",
+              "t10",
+              "t11",
+              "t12"
+            ],
+            [
+              "t13",
+              "t14",
+              "t15",
+              "t16",
+              "t17",
+              "t18",
+              "t19",
+              "t20",
+              "t21",
+              "t22",
+              "t23",
+              "t24",
+              "t25"
+            ],
+            [
+              "t26",
+              "t27",
+              "t28",
+              "t29",
+              "t30",
+              "t31",
+              "t32",
+              "t33",
+              "t34",
+              "t35",
+              "t36",
+              "t37",
+              "t38"
+            ],
+            [
+              "t39",
+              "t40",
+              "t41",
+              "t42",
+              "t43",
+              "t44",
+              "t45",
+              "t46",
+              "t47",
+              "t48",
+              "t49",
+              "t50",
+              "t51"
+            ]
+          ],
+          "dora_indicator": "t52"
+        }
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "7m"
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "t53"
+        }
+      }
+    },
+    {
+      "event_id": "e3",
+      "seq": 3,
+      "type": "discard",
+      "data": {
+        "actor": 0,
+        "tile": "7m",
+        "tsumogiri": false
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "t6"
+        }
+      }
+    },
+    {
+      "event_id": "e4",
+      "seq": 4,
+      "type": "win",
+      "data": {
+        "actor": 1,
+        "target": 0,
+        "tile": "7m",
+        "deltas": [
+          -1600,
+          1600,
+          0,
+          0
+        ],
+        "source_result": {
+          "han": {
+            "state": "known",
+            "value": 2
+          },
+          "fu": {
+            "state": "known",
+            "value": 25
+          },
+          "yaku": {
+            "state": "missing"
+          }
+        }
+      },
+      "source": {
+        "tile_ids": {
+          "tile": "t6"
+        }
+      }
+    },
+    {
+      "event_id": "e5",
+      "seq": 5,
+      "type": "end_hand",
+      "data": {}
+    },
+    {
+      "event_id": "e6",
+      "seq": 6,
+      "type": "end_game",
+      "data": {}
+    }
+  ],
+  "source": {
+    "kind": "synthetic",
+    "provenance": "Original OMI controlled two-option decision followed by a seven-pairs win."
+  },
+  "profiles": [
+    "core.record"
+  ],
+  "extensions": [],
+  "analyses": [
+    {
+      "type": "learning.decision.experimental.v1",
+      "event_ref": "e2",
+      "actor": 0,
+      "basis": "simulation",
+      "resolution": "applied",
+      "candidates": {
+        "state": "known",
+        "value": [
+          {
+            "type": "discard",
+            "tile": "7m",
+            "tsumogiri": false
+          },
+          {
+            "type": "discard",
+            "tile": "7m",
+            "tsumogiri": true
+          }
+        ]
+      },
+      "response": {
+        "state": "known",
+        "value": {
+          "type": "discard",
+          "tile": "7m",
+          "tsumogiri": false
+        }
+      }
+    },
+    {
+      "type": "learning.outcome.experimental.v1",
+      "event_ref": "e6",
+      "basis": "simulation",
+      "policy_ref": {
+        "id": "example.table-only",
+        "revision": "1"
+      },
+      "measures": {
+        "final_scores": {
+          "state": "known",
+          "value": {
+            "amounts": [
+              23400,
+              26600,
+              25000,
+              25000
+            ],
+            "scale": 1
+          }
+        },
+        "total_pt": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ]
+}

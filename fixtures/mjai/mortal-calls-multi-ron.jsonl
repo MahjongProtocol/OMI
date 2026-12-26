@@ -1,0 +1,12 @@
+{"type":"start_game"}
+{"type":"start_kyoku","bakaze":"E","kyoku":1,"honba":0,"kyotaku":0,"oya":0,"scores":[25000,25000,25000,25000],"tehais":[["?","?","?","?","?","?","?","?","?","?","?","?","?"],["?","?","?","?","?","?","?","?","?","?","?","?","?"],["?","?","?","?","?","?","?","?","?","?","?","?","?"],["?","?","?","?","?","?","?","?","?","?","?","?","?"]],"dora_marker":"P"}
+{"type":"tsumo","actor":0,"pai":"2m"}
+{"type":"dahai","actor":0,"pai":"2m","tsumogiri":true}
+{"type":"chi","actor":1,"target":0,"pai":"2m","consumed":["1m","3m"]}
+{"type":"dahai","actor":1,"pai":"E","tsumogiri":false}
+{"type":"pon","actor":2,"target":1,"pai":"E","consumed":["E","E"]}
+{"type":"dahai","actor":2,"pai":"5p","tsumogiri":false}
+{"type":"hora","actor":0,"target":2,"deltas":[2000,0,-2000,0]}
+{"type":"hora","actor":1,"target":2,"deltas":[0,4000,-4000,0]}
+{"type":"end_kyoku"}
+{"type":"end_game"}

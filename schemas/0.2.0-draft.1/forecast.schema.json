@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:forecast:experimental-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "event_ref",
+    "actor",
+    "target",
+    "model_ref",
+    "perspective",
+    "metric",
+    "scale",
+    "distribution"
+  ],
+  "properties": {
+    "type": {
+      "const": "learning.forecast.experimental.v1"
+    },
+    "event_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "actor": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "target": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "model_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      }
+    },
+    "perspective": {
+      "enum": [
+        "actor",
+        "privileged"
+      ]
+    },
+    "metric": {
+      "enum": [
+        "tenpai",
+        "winning_tile",
+        "concealed_count",
+        "deal_in",
+        "win",
+        "final_score",
+        "final_rank",
+        "hand_points",
+        "turns_to_win",
+        "award",
+        "next_action"
+      ]
+    },
+    "action": {
+      "type": "object",
+      "description": "One exact candidate from the referenced decision."
+    },
+    "tile": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "concept_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "scale": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "distribution": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "amount"
+        ],
+        "properties": {
+          "value": {
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              {
+                "enum": [
+                  "discard",
+                  "chi",
+                  "pon",
+                  "open_kan",
+                  "closed_kan",
+                  "added_kan",
+                  "win",
+                  "riichi_declared",
+                  "nuki",
+                  "pass",
+                  "abort_nine"
+                ]
+              }
+            ]
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        }
+      }
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rank_pt",
+        "score_basis",
+        "score_rate",
+        "tie_policy",
+        "precision",
+        "chip_pt",
+        "top_pt"
+      ],
+      "properties": {
+        "rank_pt": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": -10000,
+            "maximum": 10000
+          }
+        },
+        "score_basis": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "score_rate": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "tie_policy": {
+          "enum": [
+            "seat_order",
+            "share"
+          ]
+        },
+        "precision": {
+          "enum": [
+            "exact",
+            "centi_toward_zero"
+          ]
+        },
+        "chip_pt": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "top_pt": {
+          "type": "integer",
+          "minimum": -10000,
+          "maximum": 10000
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "metric": {
+        "const": "next_action"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "distribution": {
+        "items": {
+          "properties": {
+            "value": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "distribution": {
+        "items": {
+          "properties": {
+            "value": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  }
+}

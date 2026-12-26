@@ -1,0 +1,171 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-robbed-north",
+  "rules": {
+    "id": "omi.riichi.configured.85bc00a76aa5c2f32cf3d93f7c38ee26b4a3f32dd726e5e35112baeb2c47cb69",
+    "revision": "1",
+    "family": "riichi",
+    "players": 3,
+    "tile_inventory_ref": {
+      "id": "omi.tiles.riichi108.plain",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "omi.riichi.record",
+        "revision": "2",
+        "parameters": {
+          "chi_allowed": false,
+          "nuki": "north-own-draw",
+          "riichi_deposit": 1000,
+          "closed_kan_visibility": "kind-only",
+          "dealer_first_discard": "actual",
+          "rob_added_kan": true,
+          "rob_north": true,
+          "kan_dora": "immediate"
+        }
+      }
+    },
+    "provenance": {}
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "start_game",
+      "data": {}
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "start_hand",
+      "data": {
+        "hand_id": "synthetic-native-hand",
+        "round_wind": "E",
+        "hand_number": 1,
+        "honba": 0,
+        "riichi_sticks": 0,
+        "dealer": 0,
+        "scores": [
+          35000,
+          35000,
+          35000
+        ],
+        "hands": [
+          [
+            "1m",
+            "9m",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "W",
+            "P"
+          ],
+          [
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "E",
+            "E",
+            "E",
+            "N"
+          ],
+          [
+            "1m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "1s",
+            "1s",
+            "2s",
+            "3s",
+            "P",
+            "P",
+            "S",
+            "F"
+          ]
+        ],
+        "dora_indicator": "F"
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "N"
+      }
+    },
+    {
+      "event_id": "e3",
+      "seq": 3,
+      "type": "nuki",
+      "data": {
+        "actor": 0,
+        "tile": "N"
+      }
+    },
+    {
+      "event_id": "e4",
+      "seq": 4,
+      "type": "win",
+      "data": {
+        "actor": 1,
+        "target": 0,
+        "tile": "N",
+        "deltas": [
+          -3900,
+          3900,
+          0
+        ]
+      }
+    },
+    {
+      "event_id": "e5",
+      "seq": 5,
+      "type": "end_hand",
+      "data": {}
+    },
+    {
+      "event_id": "e6",
+      "seq": 6,
+      "type": "end_game",
+      "data": {}
+    }
+  ],
+  "source": {
+    "kind": "synthetic",
+    "provenance": "Original three-seat example of recorded ron on North. Source transfers are assertions."
+  },
+  "profiles": [
+    "core.record"
+  ],
+  "extensions": [],
+  "analyses": []
+}

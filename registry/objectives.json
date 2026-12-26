@@ -1,0 +1,58 @@
+{
+  "1146": {
+    "rank_pt": [
+      35,
+      15,
+      -15,
+      -35
+    ],
+    "score_basis": 25000,
+    "score_rate": 1,
+    "top_pt": 0,
+    "tie_policy": "share",
+    "precision": "centi_toward_zero",
+    "chip_pt": 0
+  },
+  "2246": {
+    "rank_pt": [
+      45,
+      5,
+      -15,
+      -35
+    ],
+    "score_basis": 25000,
+    "score_rate": 1,
+    "top_pt": 0,
+    "tie_policy": "share",
+    "precision": "centi_toward_zero",
+    "chip_pt": 0
+  },
+  "15-5": {
+    "rank_pt": [
+      15,
+      5,
+      -5,
+      -15
+    ],
+    "score_basis": 25000,
+    "score_rate": 1,
+    "top_pt": 0,
+    "tie_policy": "seat_order",
+    "precision": "exact",
+    "chip_pt": 0
+  },
+  "10-5": {
+    "rank_pt": [
+      10,
+      5,
+      -5,
+      -10
+    ],
+    "score_basis": 25000,
+    "score_rate": 1,
+    "top_pt": 0,
+    "tie_policy": "seat_order",
+    "precision": "exact",
+    "chip_pt": 0
+  }
+}

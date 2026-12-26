@@ -1,0 +1,1865 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:record:0.1.0-draft.1",
+  "title": "OMI record 0.1.0-draft.1",
+  "description": "Experimental record shape. This schema does not establish game legality.",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "omi"
+    },
+    "format_version": {
+      "const": "0.1.0-draft.1"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "rules": {
+      "$ref": "#/$defs/rules"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/participant"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/jsonValue"
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 256
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "extensions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/extension"
+      }
+    },
+    "analyses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/$defs/jsonValue"
+        }
+      }
+    }
+  },
+  "required": [
+    "format",
+    "format_version",
+    "record_id",
+    "rules",
+    "participants",
+    "events",
+    "source",
+    "profiles",
+    "extensions",
+    "analyses"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "jsonValue": {
+      "anyOf": [
+        {
+          "type": [
+            "null",
+            "boolean",
+            "string",
+            "number"
+          ]
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      ]
+    },
+    "rules": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "family": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "players": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "tile_set": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "scoring": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "family",
+        "players",
+        "tile_set",
+        "scoring"
+      ],
+      "additionalProperties": false
+    },
+    "participant": {
+      "type": "object",
+      "properties": {
+        "seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "name": {
+          "type": "string"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      },
+      "required": [
+        "seat"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "event_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "type": {
+          "enum": [
+            "start_game",
+            "start_hand",
+            "draw",
+            "discard",
+            "closed_kan",
+            "added_kan",
+            "riichi_declared",
+            "riichi_accepted",
+            "dora",
+            "win",
+            "draw_end",
+            "end_hand",
+            "end_game",
+            "opaque",
+            "chi",
+            "pon",
+            "open_kan"
+          ]
+        },
+        "data": {
+          "type": "object"
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      },
+      "required": [
+        "event_id",
+        "seq",
+        "type",
+        "data"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "start_game"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/start_gamePayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "start_hand"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/start_handPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "draw"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/drawPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "discard"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/discardPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "closed_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/closed_kanPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "added_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/added_kanPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "riichi_declared"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/riichi_declaredPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "riichi_accepted"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/riichi_acceptedPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "dora"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/doraPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "win"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/winPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "draw_end"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/draw_endPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "end_hand"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/end_handPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "end_game"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/end_gamePayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "opaque"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/opaquePayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "chi"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/chiPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "pon"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/ponPayload"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "open_kan"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "$ref": "#/$defs/open_kanPayload"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "extension": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "scope": {
+          "enum": [
+            "semantic",
+            "annotation"
+          ]
+        },
+        "critical": {
+          "type": "boolean"
+        },
+        "data": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/jsonValue"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "scope",
+        "critical",
+        "data"
+      ],
+      "additionalProperties": false
+    },
+    "sourceResult": {
+      "type": "object",
+      "properties": {
+        "han": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "fu": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "yaku": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": {
+                          "$ref": "#/$defs/jsonValue"
+                        }
+                      },
+                      {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/jsonValue"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "state",
+                "value"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "missing",
+                    "hidden",
+                    "not_applicable"
+                  ]
+                }
+              },
+              "required": [
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "han",
+        "fu",
+        "yaku"
+      ],
+      "additionalProperties": false
+    },
+    "start_gamePayload": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "start_handPayload": {
+      "type": "object",
+      "properties": {
+        "hand_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "round_wind": {
+          "enum": [
+            "E",
+            "S",
+            "W",
+            "N"
+          ]
+        },
+        "hand_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "honba": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "riichi_sticks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "dealer": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "hands": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "1m",
+                    "2m",
+                    "3m",
+                    "4m",
+                    "5m",
+                    "6m",
+                    "7m",
+                    "8m",
+                    "9m",
+                    "1p",
+                    "2p",
+                    "3p",
+                    "4p",
+                    "5p",
+                    "6p",
+                    "7p",
+                    "8p",
+                    "9p",
+                    "1s",
+                    "2s",
+                    "3s",
+                    "4s",
+                    "5s",
+                    "6s",
+                    "7s",
+                    "8s",
+                    "9s",
+                    "5mr",
+                    "5pr",
+                    "5sr",
+                    "E",
+                    "S",
+                    "W",
+                    "N",
+                    "P",
+                    "F",
+                    "C"
+                  ]
+                },
+                {
+                  "const": "?"
+                }
+              ]
+            },
+            "minItems": 13,
+            "maxItems": 13
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "dora_indicator": {
+          "oneOf": [
+            {
+              "type": "string",
+              "enum": [
+                "1m",
+                "2m",
+                "3m",
+                "4m",
+                "5m",
+                "6m",
+                "7m",
+                "8m",
+                "9m",
+                "1p",
+                "2p",
+                "3p",
+                "4p",
+                "5p",
+                "6p",
+                "7p",
+                "8p",
+                "9p",
+                "1s",
+                "2s",
+                "3s",
+                "4s",
+                "5s",
+                "6s",
+                "7s",
+                "8s",
+                "9s",
+                "5mr",
+                "5pr",
+                "5sr",
+                "E",
+                "S",
+                "W",
+                "N",
+                "P",
+                "F",
+                "C"
+              ]
+            },
+            {
+              "const": "?"
+            }
+          ]
+        }
+      },
+      "required": [
+        "hand_id",
+        "round_wind",
+        "hand_number",
+        "honba",
+        "riichi_sticks",
+        "dealer",
+        "scores",
+        "hands",
+        "dora_indicator"
+      ],
+      "additionalProperties": false
+    },
+    "drawPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "oneOf": [
+            {
+              "type": "string",
+              "enum": [
+                "1m",
+                "2m",
+                "3m",
+                "4m",
+                "5m",
+                "6m",
+                "7m",
+                "8m",
+                "9m",
+                "1p",
+                "2p",
+                "3p",
+                "4p",
+                "5p",
+                "6p",
+                "7p",
+                "8p",
+                "9p",
+                "1s",
+                "2s",
+                "3s",
+                "4s",
+                "5s",
+                "6s",
+                "7s",
+                "8s",
+                "9s",
+                "5mr",
+                "5pr",
+                "5sr",
+                "E",
+                "S",
+                "W",
+                "N",
+                "P",
+                "F",
+                "C"
+              ]
+            },
+            {
+              "const": "?"
+            }
+          ]
+        }
+      },
+      "required": [
+        "actor",
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "discardPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        },
+        "tsumogiri": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "actor",
+        "tile",
+        "tsumogiri"
+      ],
+      "additionalProperties": false
+    },
+    "closed_kanPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1m",
+              "2m",
+              "3m",
+              "4m",
+              "5m",
+              "6m",
+              "7m",
+              "8m",
+              "9m",
+              "1p",
+              "2p",
+              "3p",
+              "4p",
+              "5p",
+              "6p",
+              "7p",
+              "8p",
+              "9p",
+              "1s",
+              "2s",
+              "3s",
+              "4s",
+              "5s",
+              "6s",
+              "7s",
+              "8s",
+              "9s",
+              "5mr",
+              "5pr",
+              "5sr",
+              "E",
+              "S",
+              "W",
+              "N",
+              "P",
+              "F",
+              "C"
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "actor",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "added_kanPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1m",
+              "2m",
+              "3m",
+              "4m",
+              "5m",
+              "6m",
+              "7m",
+              "8m",
+              "9m",
+              "1p",
+              "2p",
+              "3p",
+              "4p",
+              "5p",
+              "6p",
+              "7p",
+              "8p",
+              "9p",
+              "1s",
+              "2s",
+              "3s",
+              "4s",
+              "5s",
+              "6s",
+              "7s",
+              "8s",
+              "9s",
+              "5mr",
+              "5pr",
+              "5sr",
+              "E",
+              "S",
+              "W",
+              "N",
+              "P",
+              "F",
+              "C"
+            ]
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "riichi_declaredPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        }
+      },
+      "required": [
+        "actor"
+      ],
+      "additionalProperties": false
+    },
+    "riichi_acceptedPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "actor"
+      ],
+      "additionalProperties": false
+    },
+    "doraPayload": {
+      "type": "object",
+      "properties": {
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        }
+      },
+      "required": [
+        "tile"
+      ],
+      "additionalProperties": false
+    },
+    "winPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "ura_indicators": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1m",
+              "2m",
+              "3m",
+              "4m",
+              "5m",
+              "6m",
+              "7m",
+              "8m",
+              "9m",
+              "1p",
+              "2p",
+              "3p",
+              "4p",
+              "5p",
+              "6p",
+              "7p",
+              "8p",
+              "9p",
+              "1s",
+              "2s",
+              "3s",
+              "4s",
+              "5s",
+              "6s",
+              "7s",
+              "8s",
+              "9s",
+              "5mr",
+              "5pr",
+              "5sr",
+              "E",
+              "S",
+              "W",
+              "N",
+              "P",
+              "F",
+              "C"
+            ]
+          }
+        },
+        "source_result": {
+          "$ref": "#/$defs/sourceResult"
+        },
+        "scoring_conditions": {
+          "$ref": "#/$defs/scoringConditions"
+        }
+      },
+      "required": [
+        "actor",
+        "target"
+      ],
+      "additionalProperties": false
+    },
+    "draw_endPayload": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "deltas": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "end_handPayload": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "end_gamePayload": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "opaquePayload": {
+      "type": "object",
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "source_type"
+      ],
+      "additionalProperties": false
+    },
+    "chiPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1m",
+              "2m",
+              "3m",
+              "4m",
+              "5m",
+              "6m",
+              "7m",
+              "8m",
+              "9m",
+              "1p",
+              "2p",
+              "3p",
+              "4p",
+              "5p",
+              "6p",
+              "7p",
+              "8p",
+              "9p",
+              "1s",
+              "2s",
+              "3s",
+              "4s",
+              "5s",
+              "6s",
+              "7s",
+              "8s",
+              "9s",
+              "5mr",
+              "5pr",
+              "5sr",
+              "E",
+              "S",
+              "W",
+              "N",
+              "P",
+              "F",
+              "C"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "ponPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1m",
+              "2m",
+              "3m",
+              "4m",
+              "5m",
+              "6m",
+              "7m",
+              "8m",
+              "9m",
+              "1p",
+              "2p",
+              "3p",
+              "4p",
+              "5p",
+              "6p",
+              "7p",
+              "8p",
+              "9p",
+              "1s",
+              "2s",
+              "3s",
+              "4s",
+              "5s",
+              "6s",
+              "7s",
+              "8s",
+              "9s",
+              "5mr",
+              "5pr",
+              "5sr",
+              "E",
+              "S",
+              "W",
+              "N",
+              "P",
+              "F",
+              "C"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "open_kanPayload": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "tile": {
+          "type": "string",
+          "enum": [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "6m",
+            "7m",
+            "8m",
+            "9m",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "8p",
+            "9p",
+            "1s",
+            "2s",
+            "3s",
+            "4s",
+            "5s",
+            "6s",
+            "7s",
+            "8s",
+            "9s",
+            "5mr",
+            "5pr",
+            "5sr",
+            "E",
+            "S",
+            "W",
+            "N",
+            "P",
+            "F",
+            "C"
+          ]
+        },
+        "consumed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "1m",
+              "2m",
+              "3m",
+              "4m",
+              "5m",
+              "6m",
+              "7m",
+              "8m",
+              "9m",
+              "1p",
+              "2p",
+              "3p",
+              "4p",
+              "5p",
+              "6p",
+              "7p",
+              "8p",
+              "9p",
+              "1s",
+              "2s",
+              "3s",
+              "4s",
+              "5s",
+              "6s",
+              "7s",
+              "8s",
+              "9s",
+              "5mr",
+              "5pr",
+              "5sr",
+              "E",
+              "S",
+              "W",
+              "N",
+              "P",
+              "F",
+              "C"
+            ]
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "actor",
+        "target",
+        "tile",
+        "consumed"
+      ],
+      "additionalProperties": false
+    },
+    "scoringConditions": {
+      "type": "object",
+      "properties": {
+        "riichi": {
+          "type": "boolean"
+        },
+        "double_riichi": {
+          "type": "boolean"
+        },
+        "ippatsu": {
+          "type": "boolean"
+        },
+        "rinshan": {
+          "type": "boolean"
+        },
+        "chankan": {
+          "type": "boolean"
+        },
+        "haitei": {
+          "type": "boolean"
+        },
+        "houtei": {
+          "type": "boolean"
+        },
+        "tenhou": {
+          "type": "boolean"
+        },
+        "chiihou": {
+          "type": "boolean"
+        },
+        "renhou": {
+          "type": "boolean"
+        },
+        "nagashi_mangan": {
+          "type": "boolean"
+        },
+        "open_riichi": {
+          "type": "boolean"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  }
+}

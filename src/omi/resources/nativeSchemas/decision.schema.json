@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:learning-decision:experimental-v1",
+  "title": "Optional riichi decision evidence, stored as an analysis",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "event_ref", "actor", "basis", "resolution", "candidates", "response"],
+  "properties": {
+    "type": {"const": "learning.decision.experimental.v1"},
+    "event_ref": {"type": "string", "minLength": 1},
+    "actor": {"type": "integer", "minimum": 0, "maximum": 3},
+    "basis": {"enum": ["source", "simulation"]},
+    "resolution": {"enum": ["applied", "passed", "preempted", "timeout", "rejected", "unavailable", "unresolved"]},
+    "candidates": {
+      "oneOf": [
+        {"$ref": "#/$defs/unknown"},
+        {
+          "type": "object", "required": ["state", "value"], "additionalProperties": false,
+          "properties": {
+            "state": {"const": "known"},
+            "value": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/action"}}
+          }
+        }
+      ]
+    },
+    "response": {
+      "oneOf": [
+        {"$ref": "#/$defs/unknown"},
+        {
+          "type": "object", "required": ["state", "value"], "additionalProperties": false,
+          "properties": {"state": {"const": "known"}, "value": {"$ref": "#/$defs/action"}}
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "unknown": {
+      "type": "object", "required": ["state"], "additionalProperties": false,
+      "properties": {"state": {"enum": ["missing", "hidden", "not_applicable"]}}
+    },
+    "tile": {"type": "string", "pattern": "^([1-9][mps]|5[mps]r|[ESWNPFC])$"},
+    "action": {
+      "type": "object", "required": ["type"], "additionalProperties": false,
+      "properties": {
+        "type": {"type": "string"}, "tile": {"$ref": "#/$defs/tile"},
+        "tsumogiri": {"type": "boolean"},
+        "consumed": {"type": "array", "items": {"$ref": "#/$defs/tile"}}
+      },
+      "oneOf": [
+        {"properties": {"type": {"enum": ["pass", "win", "riichi_declared", "nuki", "abort_nine"]}}, "maxProperties": 1},
+        {"properties": {"type": {"const": "discard"}}, "required": ["tile", "tsumogiri"], "maxProperties": 3},
+        {"properties": {"type": {"const": "added_kan"}}, "required": ["tile"], "maxProperties": 2},
+        {"properties": {"type": {"enum": ["chi", "pon"]}, "consumed": {"minItems": 2, "maxItems": 2}}, "required": ["consumed"], "maxProperties": 2},
+        {"properties": {"type": {"const": "open_kan"}, "consumed": {"minItems": 3, "maxItems": 3}}, "required": ["consumed"], "maxProperties": 2},
+        {"properties": {"type": {"const": "closed_kan"}, "consumed": {"minItems": 4, "maxItems": 4}}, "required": ["consumed"], "maxProperties": 2}
+      ]
+    }
+  }
+}

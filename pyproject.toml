@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "open-mahjong-interoperability"
+version = "0.3.0b1"
+description = "Open Mahjong Interoperability reference SDK for records, replay, scoring and AI training"
+authors = [{name = "Mahjong Protocol contributors"}]
+keywords = ["mahjong", "riichi", "mjai", "interoperability", "replay"]
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = ["jsonschema>=4.23,<5"]
+
+[project.urls]
+Homepage = "https://github.com/MahjongProtocol/OMI"
+Specification = "https://github.com/MahjongProtocol/OMI/tree/main/spec"
+Issues = "https://github.com/MahjongProtocol/OMI/issues"
+
+[project.optional-dependencies]
+scoring = ["mahjong==2.0.0"]
+
+[project.scripts]
+omi = "omi.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "hypothesis>=6.120,<7", "ruff>=0.9,<1", "mypy>=1.14,<2", "types-jsonschema>=4.23"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/omi"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src/omi", "/tests", "/tools", "/examples", "/schemas", "/spec",
+  "/registry", "/fixtures", "/conformance", "/docs", "/assets",
+  "/LICENSE", "/NOTICE", "/README*.md", "/GOVERNANCE.md", "/CONTRIBUTING.md",
+  "/SECURITY.md", "/ROADMAP.md", "/CITATION.cff", "/CONFORMANCE.json", "/uv.lock",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["outputs", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true

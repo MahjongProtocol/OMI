@@ -1,0 +1,48 @@
+name: Interoperability
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.13', '3.14']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+        with:
+          version: '0.12.9'
+          python-version: ${{ matrix.python }}
+          enable-cache: true
+      - run: uv sync --locked --all-extras
+      - run: uv run --locked ruff check .
+      - run: uv run --locked ruff format --check .
+      - run: uv run --locked mypy src/omi
+      - run: node --version
+      - run: uv run --locked --all-extras pytest
+      - run: uv build
+      - name: Check the installed wheel outside the source tree
+        shell: bash
+        run: |
+          set -eu
+          uv export --locked --no-dev --no-emit-project --extra scoring --no-hashes --output-file "$RUNNER_TEMP/runtime.txt"
+          uv venv "$RUNNER_TEMP/omi-wheel"
+          python="$RUNNER_TEMP/omi-wheel/bin/python"
+          uv pip install --python "$python" -c "$RUNNER_TEMP/runtime.txt" dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$python" -I "$GITHUB_WORKSPACE/tools/verify_native.py" --core-only
+          uv pip install --python "$python" -c "$RUNNER_TEMP/runtime.txt" "mahjong==2.0.0"
+          "$python" -I "$GITHUB_WORKSPACE/tools/verify_native.py"
+          "$python" -I "$GITHUB_WORKSPACE/tools/verify_quickstart.py"

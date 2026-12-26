@@ -1,0 +1,6 @@
+{"type":"start_game","names":["Synthetic A","Synthetic B","Synthetic C","Synthetic D"]}
+{"type":"start_kyoku","bakaze":"E","kyoku":1,"honba":0,"kyotaku":0,"oya":0,"scores":[25000,25000,25000,25000],"tehais":[["1m","2m","3m","1p","2p","3p","4p","5pr","6p","7s","8s","9s","E"],["?","?","?","?","?","?","?","?","?","?","?","?","?"],["?","?","?","?","?","?","?","?","?","?","?","?","?"],["?","?","?","?","?","?","?","?","?","?","?","?","?"]],"dora_marker":"P"}
+{"type":"tsumo","actor":0,"pai":"E"}
+{"type":"hora","actor":0,"target":0,"pai":"E","uradora_markers":[],"hora_tehais":["1m","2m","3m","1p","2p","3p","4p","5pr","6p","7s","8s","9s","E","E"],"fan":2,"fu":30,"yakus":[["akadora",1],["menzenchin_tsumoho",1]],"hora_points":3000,"deltas":[3000,-1000,-1000,-1000],"scores":[28000,24000,24000,24000]}
+{"type":"end_kyoku"}
+{"type":"end_game"}

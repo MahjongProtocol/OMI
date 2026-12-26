@@ -1,0 +1,13 @@
+OMI — Open Mahjong Interoperability
+Copyright 2026 Mahjong Protocol contributors
+
+Project-authored specifications, schemas, registry descriptions, software and
+synthetic examples are licensed under the Apache License, Version 2.0.
+
+Third-party software and materials retain their own licenses. The optional
+MahjongRepository mahjong scoring library is MIT-licensed and installed
+separately. This distribution does not include the Mortal, Mjx or mjai engines.
+
+Upstream names and codes identify interoperability targets. No endorsement
+or transfer of trademarks is implied. Converting an external log, image,
+model or rulebook does not grant any rights to redistribute it.

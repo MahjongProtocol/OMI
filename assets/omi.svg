@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">OMI — three connected circles on a Mahjong tile</title>
+  <rect width="512" height="512" rx="110" fill="#092e35"/>
+  <rect x="116" y="76" width="280" height="380" rx="54" fill="#16b596"/>
+  <rect x="116" y="56" width="280" height="374" rx="54" fill="#fcf9eb"/>
+  <polygon points="188,151 206,141 324,335 306,345" fill="#076d64"/>
+  <circle cx="197" cy="146" r="50" fill="#076d64"/>
+  <circle cx="315" cy="340" r="50" fill="#076d64"/>
+  <circle cx="197" cy="146" r="30" fill="#fcf9eb"/>
+  <circle cx="315" cy="340" r="30" fill="#fcf9eb"/>
+  <circle cx="197" cy="146" r="13" fill="#076d64"/>
+  <circle cx="315" cy="340" r="13" fill="#076d64"/>
+  <circle cx="256" cy="243" r="50" fill="#ea523a"/>
+  <circle cx="256" cy="243" r="22" fill="#fcf9eb"/>
+</svg>

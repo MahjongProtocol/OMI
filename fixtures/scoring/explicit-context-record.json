@@ -1,0 +1,190 @@
+{
+  "format": "omi",
+  "format_version": "0.1.0-draft.1",
+  "record_id": "synthetic-scoring",
+  "rules": {
+    "id": "riichi4-standard",
+    "version": "0.1.0-draft.1",
+    "family": "riichi",
+    "players": 4,
+    "tile_set": "riichi-136",
+    "scoring": {
+      "has_aka_dora": true,
+      "has_open_tanyao": true,
+      "has_double_yakuman": true,
+      "kazoe_limit": "yakuman",
+      "kiriage": false,
+      "fu_for_open_pinfu": true,
+      "fu_for_pinfu_tsumo": false,
+      "renhou_as_yakuman": false,
+      "has_daisharin": false,
+      "has_daisharin_other_suits": false,
+      "has_sashikomi_yakuman": false,
+      "limit_to_sextuple_yakuman": true,
+      "paarenchan_needs_yaku": true,
+      "has_daichisei": false
+    }
+  },
+  "participants": [
+    {
+      "seat": 0
+    },
+    {
+      "seat": 1
+    },
+    {
+      "seat": 2
+    },
+    {
+      "seat": 3
+    }
+  ],
+  "events": [
+    {
+      "event_id": "game",
+      "seq": 0,
+      "type": "start_game",
+      "data": {}
+    },
+    {
+      "event_id": "start",
+      "seq": 1,
+      "type": "start_hand",
+      "data": {
+        "hand_id": "h1",
+        "round_wind": "E",
+        "hand_number": 1,
+        "honba": 0,
+        "riichi_sticks": 0,
+        "dealer": 0,
+        "scores": [
+          25000,
+          25000,
+          25000,
+          25000
+        ],
+        "hands": [
+          [
+            "1m",
+            "2m",
+            "3m",
+            "4m",
+            "5m",
+            "1p",
+            "2p",
+            "3p",
+            "7s",
+            "8s",
+            "9s",
+            "P",
+            "P"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ]
+        ],
+        "dora_indicator": "N"
+      }
+    },
+    {
+      "event_id": "draw",
+      "seq": 2,
+      "type": "draw",
+      "data": {
+        "actor": 0,
+        "tile": "6m"
+      }
+    },
+    {
+      "event_id": "win",
+      "seq": 3,
+      "type": "win",
+      "data": {
+        "actor": 0,
+        "target": 0,
+        "tile": "6m",
+        "ura_indicators": [
+          "N"
+        ],
+        "source_result": {
+          "han": {
+            "state": "known",
+            "value": 99
+          },
+          "fu": {
+            "state": "missing"
+          },
+          "yaku": {
+            "state": "missing"
+          }
+        },
+        "scoring_conditions": {
+          "riichi": true,
+          "double_riichi": false,
+          "ippatsu": false,
+          "rinshan": false,
+          "chankan": false,
+          "haitei": false,
+          "houtei": false,
+          "tenhou": false,
+          "chiihou": false,
+          "renhou": false,
+          "nagashi_mangan": false,
+          "open_riichi": false
+        }
+      }
+    }
+  ],
+  "source": {
+    "kind": "synthetic",
+    "license": "CC0-1.0"
+  },
+  "profiles": [
+    "core.record",
+    "riichi4.record"
+  ],
+  "extensions": [],
+  "analyses": []
+}

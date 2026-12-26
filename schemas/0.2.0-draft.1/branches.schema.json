@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:example:omi:schema:branches:experimental-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "id",
+    "event_ref",
+    "actor",
+    "basis",
+    "world",
+    "randomness",
+    "engine_ref",
+    "policy_ref",
+    "horizon",
+    "objective",
+    "scale",
+    "entries"
+  ],
+  "properties": {
+    "type": {
+      "const": "learning.branches.experimental.v1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "event_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "actor": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "basis": {
+      "enum": [
+        "sampled",
+        "privileged"
+      ]
+    },
+    "world": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "randomness": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "engine_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      }
+    },
+    "policy_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      }
+    },
+    "horizon": {
+      "enum": [
+        "hand",
+        "game"
+      ]
+    },
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rank_pt",
+        "score_basis",
+        "score_rate",
+        "tie_policy",
+        "precision",
+        "chip_pt",
+        "top_pt"
+      ],
+      "properties": {
+        "rank_pt": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": -10000,
+            "maximum": 10000
+          }
+        },
+        "score_basis": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "score_rate": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "tie_policy": {
+          "enum": [
+            "seat_order",
+            "share"
+          ]
+        },
+        "precision": {
+          "enum": [
+            "exact",
+            "centi_toward_zero"
+          ]
+        },
+        "chip_pt": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "top_pt": {
+          "type": "integer",
+          "minimum": -10000,
+          "maximum": 10000
+        }
+      }
+    },
+    "scale": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "amount"
+        ],
+        "properties": {
+          "action": {
+            "type": "object",
+            "description": "One exact candidate from the referenced decision."
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          }
+        }
+      }
+    }
+  }
+}

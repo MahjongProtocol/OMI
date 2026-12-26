@@ -1,0 +1,92 @@
+{
+  "format": "omi",
+  "format_version": "0.2.0-draft.1",
+  "record_id": "synthetic-wildcard-study",
+  "source": {
+    "kind": "synthetic",
+    "provenance": "Original OMI interchange case. Event payloads use an illustrative local vocabulary."
+  },
+  "rules": {
+    "id": "example.wildcard-study",
+    "revision": "1",
+    "family": "example.wildcard-study",
+    "players": 2,
+    "tile_inventory_ref": {
+      "id": "example.tiles.custom",
+      "revision": "1"
+    },
+    "modules": {
+      "record": {
+        "id": "example.wildcard-study.record",
+        "revision": "1",
+        "parameters": {
+          "wildcards": [
+            "J"
+          ],
+          "concealed_size": 7
+        }
+      }
+    },
+    "provenance": {
+      "kind": "synthetic"
+    }
+  },
+  "participants": [
+    {
+      "seat": 1
+    },
+    {
+      "seat": 1
+    }
+  ],
+  "profiles": [
+    "core.record",
+    "example.wildcard-study.record"
+  ],
+  "events": [
+    {
+      "event_id": "e0",
+      "seq": 0,
+      "type": "deal",
+      "data": {
+        "visible": [
+          [
+            "J",
+            "R",
+            "R",
+            "G",
+            "B",
+            "B",
+            "Y"
+          ],
+          {
+            "state": "hidden"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "e1",
+      "seq": 1,
+      "type": "assign",
+      "data": {
+        "actor": 0,
+        "face": "J",
+        "represents": "R"
+      }
+    },
+    {
+      "event_id": "e2",
+      "seq": 2,
+      "type": "result",
+      "data": {
+        "score": {
+          "state": "known",
+          "value": 0
+        }
+      }
+    }
+  ],
+  "analyses": [],
+  "extensions": []
+}

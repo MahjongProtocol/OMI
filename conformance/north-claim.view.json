@@ -1,0 +1,223 @@
+{
+  "profile": "riichi3.conservative-player-view.v1",
+  "player": 0,
+  "hands": [
+    {
+      "state": "known",
+      "value": [
+        {
+          "state": "known",
+          "value": "1m"
+        },
+        {
+          "state": "known",
+          "value": "9m"
+        },
+        {
+          "state": "known",
+          "value": "1s"
+        },
+        {
+          "state": "known",
+          "value": "2s"
+        },
+        {
+          "state": "known",
+          "value": "3s"
+        },
+        {
+          "state": "known",
+          "value": "4s"
+        },
+        {
+          "state": "known",
+          "value": "5s"
+        },
+        {
+          "state": "known",
+          "value": "6s"
+        },
+        {
+          "state": "known",
+          "value": "7s"
+        },
+        {
+          "state": "known",
+          "value": "8s"
+        },
+        {
+          "state": "known",
+          "value": "9s"
+        },
+        {
+          "state": "known",
+          "value": "W"
+        },
+        {
+          "state": "known",
+          "value": "P"
+        },
+        {
+          "state": "known",
+          "value": "N"
+        }
+      ]
+    },
+    {
+      "state": "hidden"
+    },
+    {
+      "state": "hidden"
+    }
+  ],
+  "rivers": [
+    [],
+    [],
+    []
+  ],
+  "melds": [
+    [],
+    [],
+    []
+  ],
+  "scores": {
+    "state": "known",
+    "value": [
+      35000,
+      35000,
+      35000
+    ]
+  },
+  "riichi_sticks": {
+    "state": "known",
+    "value": 0
+  },
+  "indicators": [
+    {
+      "state": "known",
+      "value": "F"
+    }
+  ],
+  "phase": "awaiting_discard",
+  "current_actor": {
+    "state": "known",
+    "value": 0
+  },
+  "last_draw": {
+    "state": "known",
+    "value": {
+      "actor": 0,
+      "tile": {
+        "state": "known",
+        "value": "N"
+      }
+    }
+  },
+  "last_discard": {
+    "state": "not_applicable"
+  },
+  "riichi_declared": [
+    false,
+    false,
+    false
+  ],
+  "riichi_accepted": [
+    false,
+    false,
+    false
+  ],
+  "round_wind": {
+    "state": "known",
+    "value": "E"
+  },
+  "hand_number": {
+    "state": "known",
+    "value": 1
+  },
+  "dealer": {
+    "state": "known",
+    "value": 0
+  },
+  "honba": {
+    "state": "known",
+    "value": 0
+  },
+  "players": 3,
+  "public_rules": {
+    "family": "riichi",
+    "modules": {
+      "record": {
+        "id": "omi.riichi.record",
+        "parameters": {
+          "chi_allowed": false,
+          "closed_kan_visibility": "kind-only",
+          "dealer_first_discard": "actual",
+          "kan_dora": "immediate",
+          "nuki": "north-own-draw",
+          "riichi_deposit": 1000,
+          "rob_added_kan": true,
+          "rob_north": true
+        },
+        "revision": "2"
+      }
+    },
+    "players": 3,
+    "tile_inventory_ref": {
+      "id": "omi.tiles.riichi108.plain",
+      "revision": "1"
+    }
+  },
+  "nuki": [
+    [],
+    [],
+    []
+  ],
+  "revision": 3,
+  "history_limit": 128,
+  "history_scope": "recent-visible-events",
+  "history": [
+    {
+      "type": "start_game"
+    },
+    {
+      "type": "start_hand",
+      "round_wind": {
+        "state": "known",
+        "value": "E"
+      },
+      "hand_number": {
+        "state": "known",
+        "value": 1
+      },
+      "honba": {
+        "state": "known",
+        "value": 0
+      },
+      "riichi_sticks": {
+        "state": "known",
+        "value": 0
+      },
+      "dealer": {
+        "state": "known",
+        "value": 0
+      },
+      "scores": [
+        35000,
+        35000,
+        35000
+      ],
+      "dora_indicator": {
+        "state": "known",
+        "value": "F"
+      }
+    },
+    {
+      "type": "draw",
+      "actor": 0,
+      "tile": {
+        "state": "known",
+        "value": "N"
+      }
+    }
+  ]
+}

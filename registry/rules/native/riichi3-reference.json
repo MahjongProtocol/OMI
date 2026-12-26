@@ -1,0 +1,27 @@
+{
+  "id": "omi.riichi3.reference",
+  "revision": "1",
+  "family": "riichi",
+  "players": 3,
+  "tile_inventory_ref": {
+    "id": "omi.tiles.riichi108.red2",
+    "revision": "1"
+  },
+  "modules": {
+    "record": {
+      "id": "omi.riichi.record",
+      "revision": "1",
+      "parameters": {
+        "chi_allowed": false,
+        "nuki": "north-own-draw",
+        "riichi_deposit": 1000,
+        "closed_kan_visibility": "kind-only"
+      }
+    }
+  },
+  "provenance": {
+    "kind": "OMI integration profile",
+    "source_notes": "Self-owned finite integration semantics; not a certified rulebook.",
+    "semantic_contract": "0.2.0-draft.1"
+  }
+}
